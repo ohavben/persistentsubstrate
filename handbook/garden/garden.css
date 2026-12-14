@@ -1,0 +1,66 @@
+/* garden.css: borders, separators, corners and flourishes out of Ohav's forest, each wide, medium and thin.
+   Written by garden/css.py from what garden/build.py measured; change them, not this file.
+
+   <section class="garden-border-wide"> ... </section>      a box in a trellis; -medium: a braid of two branches; -thin: a vine
+   <hr class="garden-separator-medium">                     fits any width: its middle repeats, its two ends do not
+   <div class="garden-corner-thin"></div>                   in a box with position: relative; the top left corner
+        class="garden-corner-thin right bottom"             the others: right, bottom, or both
+   <div class="garden-flourish-wide"></div>                 in the middle of its line; above or below a heading
+   <div class="garden-arch"><h2> ... </h2></div>            a heading under an arch; .b and .c: two other arches
+   <footer class="garden-fence"> ... </footer>              a wicker fence along the top edge
+
+   --garden: 1     the size of all of it; set it on :root or on one element (.7 for a small card, 1.4 for a hero) */
+:root { --garden: 1; }
+[class*="garden-corner-"], [class*="garden-flourish-"], hr[class*="garden-separator-"] { pointer-events: none; }
+
+.garden-border-wide {                /* the box's own edge, and its background's, lies under the branch; the leaves hang out by 27px */
+  box-sizing: border-box; min-inline-size: calc(var(--garden) * 319px); min-block-size: calc(var(--garden) * 319px);      /* room for one whole stretch between two corners */
+  border: calc(var(--garden) * 77px) solid transparent; border-radius: calc(var(--garden) * 107.7px); margin: calc(var(--garden) * 27px);
+  background-origin: border-box !important;      /* holds also after a `background:` of your own */
+  border-image: url("frame-wide.webp") 269 / calc(var(--garden) * 134.7px) / calc(var(--garden) * 27px) round; }
+.garden-border-medium {                /* the box's own edge, and its background's, lies under the branch; the leaves hang out by 28px */
+  box-sizing: border-box; min-inline-size: calc(var(--garden) * 270px); min-block-size: calc(var(--garden) * 270px);      /* room for one whole stretch between two corners */
+  border: calc(var(--garden) * 24px) solid transparent; border-radius: calc(var(--garden) * 71.4px); margin: calc(var(--garden) * 28px);
+  background-origin: border-box !important;      /* holds also after a `background:` of your own */
+  border-image: url("frame-medium.webp") 199 / calc(var(--garden) * 99.4px) / calc(var(--garden) * 28px) round; }
+.garden-border-thin {                /* the box's own edge, and its background's, lies under the branch; the leaves hang out by 21.2px */
+  box-sizing: border-box; min-inline-size: calc(var(--garden) * 185px); min-block-size: calc(var(--garden) * 185px);      /* room for one whole stretch between two corners */
+  border: calc(var(--garden) * 18.8px) solid transparent; border-radius: calc(var(--garden) * 48.1px); margin: calc(var(--garden) * 21.2px);
+  background-origin: border-box !important;      /* holds also after a `background:` of your own */
+  border-image: url("frame-thin.webp") 139 / calc(var(--garden) * 69.3px) / calc(var(--garden) * 21.2px) round; }
+hr.garden-separator-wide {
+  height: 0; border: 0 solid transparent; border-top-width: calc(var(--garden) * 104px); margin: calc(var(--garden) * 52px) 0;
+  border-image: url("separator-wide.webp") 100% 199 0 190 / calc(var(--garden) * 104px) calc(var(--garden) * 99.5px) 0 calc(var(--garden) * 95px) / 0 round; }
+hr.garden-separator-medium {
+  height: 0; border: 0 solid transparent; border-top-width: calc(var(--garden) * 52px); margin: calc(var(--garden) * 26px) 0;
+  border-image: url("separator-medium.webp") 100% 230 0 169 / calc(var(--garden) * 52px) calc(var(--garden) * 115px) 0 calc(var(--garden) * 84.5px) / 0 round; }
+hr.garden-separator-thin {
+  height: 0; border: 0 solid transparent; border-top-width: calc(var(--garden) * 40px); margin: calc(var(--garden) * 20px) 0;
+  border-image: url("separator-thin.webp") 100% 112 0 112 / calc(var(--garden) * 40px) calc(var(--garden) * 56px) 0 calc(var(--garden) * 56px) / 0 round; }
+.garden-corner-wide { position: absolute; left: 0; top: 0; width: calc(var(--garden) * 300px); aspect-ratio: 300 / 294; max-width: 45%;
+  background: url("corner-wide.webp") 0 0 / 100% 100% no-repeat; transform: scale(1, 1); }
+.garden-corner-wide.right { left: auto; right: 0; transform: scale(-1, 1); }
+.garden-corner-wide.bottom { top: auto; bottom: 0; transform: scale(1, -1); }
+.garden-corner-wide.right.bottom { transform: scale(-1, -1); }
+.garden-corner-medium { position: absolute; left: 0; top: 0; width: calc(var(--garden) * 230px); aspect-ratio: 230 / 242; max-width: 45%;
+  background: url("corner-medium.webp") 0 0 / 100% 100% no-repeat; transform: scale(1, -1); }
+.garden-corner-medium.right { left: auto; right: 0; transform: scale(-1, -1); }
+.garden-corner-medium.bottom { top: auto; bottom: 0; transform: scale(1, 1); }
+.garden-corner-medium.right.bottom { transform: scale(-1, 1); }
+.garden-corner-thin { position: absolute; left: 0; top: 0; width: calc(var(--garden) * 125px); aspect-ratio: 125 / 125; max-width: 45%;
+  background: url("corner-thin.webp") 0 0 / 100% 100% no-repeat; transform: scale(1, 1); }
+.garden-corner-thin.right { left: auto; right: 0; transform: scale(-1, 1); }
+.garden-corner-thin.bottom { top: auto; bottom: 0; transform: scale(1, -1); }
+.garden-corner-thin.right.bottom { transform: scale(-1, -1); }
+.garden-flourish-wide { width: calc(var(--garden) * 684px); max-width: 100%; aspect-ratio: 684 / 145; margin: calc(var(--garden) * 12px) auto;
+  background: url("flourish-wide.webp") 50% / contain no-repeat; }
+.garden-flourish-medium { width: calc(var(--garden) * 320px); max-width: 100%; aspect-ratio: 320 / 78; margin: calc(var(--garden) * 12px) auto;
+  background: url("flourish-medium.webp") 50% / contain no-repeat; }
+.garden-flourish-thin { width: calc(var(--garden) * 118px); max-width: 100%; aspect-ratio: 118 / 54; margin: calc(var(--garden) * 12px) auto;
+  background: url("flourish-thin.webp") 50% / contain no-repeat; }
+.garden-arch { width: calc(var(--garden) * 420px); max-width: 100%; aspect-ratio: 420 / 392; margin-inline: auto; box-sizing: border-box; padding: calc(var(--garden) * 95px) calc(var(--garden) * 138px) 0;
+  display: grid; place-content: center; text-align: center; background: url("arch-a.webp") 50% 100% / contain no-repeat; }
+.garden-arch.b { background-image: url("arch-b.webp"); }
+.garden-arch.c { background-image: url("arch-c.webp"); }
+.garden-fence { border-top: calc(var(--garden) * 96px) solid transparent; background: url("strip-fence.webp") 0 0 / auto calc(var(--garden) * 96px) repeat-x border-box; }
+@media print { [class*="garden-"] { background-image: none; border-image: none; } }

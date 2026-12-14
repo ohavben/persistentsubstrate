@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ハンドブック · LTMS</title>
+<meta name="description" content="忘れないエージェントの育て方。">
+<link rel="canonical" href="https://persistentsubstrate.com/handbook/ja/"><link rel="alternate" hreflang="en" href="https://persistentsubstrate.com/handbook/"><link rel="alternate" hreflang="he" href="https://persistentsubstrate.com/handbook/he/"><link rel="alternate" hreflang="fr" href="https://persistentsubstrate.com/handbook/fr/"><link rel="alternate" hreflang="es" href="https://persistentsubstrate.com/handbook/es/"><link rel="alternate" hreflang="pt" href="https://persistentsubstrate.com/handbook/pt/"><link rel="alternate" hreflang="ja" href="https://persistentsubstrate.com/handbook/ja/"><link rel="alternate" hreflang="ko" href="https://persistentsubstrate.com/handbook/ko/"><link rel="alternate" hreflang="zh" href="https://persistentsubstrate.com/handbook/zh/"><link rel="alternate" hreflang="x-default" href="https://persistentsubstrate.com/handbook/">
+<meta property="og:title" content="ハンドブック"><meta property="og:description" content="忘れないエージェントの育て方。"><meta property="og:type" content="book"><meta property="og:url" content="https://persistentsubstrate.com/handbook/ja/"><meta property="og:image" content="https://persistentsubstrate.com/handbook/card.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="../garden/garden.css"><link rel="stylesheet" href="../book.css">
+<script>try{const t=localStorage.getItem('handbook-theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#book">本文へ</a>
+<nav class="bar"><a class="brand" href="../../" lang="en" dir="ltr">LTMS</a><div class="langs"><a href="../" hreflang="en" lang="en">English</a><a href="../he/" hreflang="he" lang="he">עברית</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt/" hreflang="pt" lang="pt">Português</a><a href="../ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../zh/" hreflang="zh" lang="zh">中文</a></div><button class="switch" type="button" data-light="明るく" data-dark="暗く">暗く</button></nav>
+<main id="book">
+<header class="cover garden-border-medium"><h1>ハンドブック</h1><p class="sub">忘れないエージェントの育て方。</p><div class="garden-flourish-medium"></div></header>
+<details class="contents"><summary>目次</summary><ol><li class="l2"><a href="#第1章--記憶喪失の主人公">第1章 · 記憶喪失の主人公</a></li><li class="l3"><a href="#また1レベルから">また1レベルから</a></li><li class="l3"><a href="#mp">MP</a></li><li class="l3"><a href="#大休憩">大休憩</a></li><li class="l3"><a href="#五つの状態異常">五つの状態異常</a></li><li class="l2"><a href="#第2章--エージェントのキャラを立てよう">第2章 · エージェントのキャラを立てよう</a></li><li class="l3"><a href="#ポーチ">ポーチ</a></li><li class="l3"><a href="#探し方は二つ">探し方は二つ</a></li><li class="l3"><a href="#ハウスルール">ハウスルール</a></li><li class="l3"><a href="#一つの机に二人">一つの机に二人</a></li><li class="l3"><a href="#年輪ねんりん">年輪（ねんりん）</a></li><li class="l3"><a href="#最初の夜">最初の夜</a></li><li class="l2"><a href="#第3章--エージェントをパーティに連れていこう">第3章 · エージェントをパーティに連れていこう</a></li><li class="l2"><a href="#第4章--性格は各自持参のこと">第4章 · 性格は各自持参のこと</a></li><li class="l3"><a href="#エージェントの壊れ方">エージェントの壊れ方</a></li><li class="l3"><a href="#錨いかり">錨（いかり）</a></li><li class="l3"><a href="#地形">地形</a></li><li class="l3"><a href="#三すくみ">三すくみ</a></li><li class="l3"><a href="#サンプルキャラクター">サンプルキャラクター</a></li><li class="l3"><a href="#名前">名前</a></li><li class="l3"><a href="#卓を回すのは君だ">卓を回すのは君だ</a></li><li class="l3"><a href="#迷宮の歩き方">迷宮の歩き方</a></li><li class="l3"><a href="#手入れ">手入れ</a></li><li class="l2"><a href="#第5章--真の名">第5章 · 真の名</a></li><li class="l2"><a href="#動作環境">動作環境</a></li><li class="l2"><a href="#エージェントに育つ記憶を">エージェントに、育つ記憶を</a></li><li class="l2"><a href="#円卓会議">円卓会議</a></li></ol></details>
+<div class="chapter">
+
+<p><strong>この本の読み方：</strong> ほとんどの項目は、四つの部分でできている。枠の中は読み上げ文だ。声に出して読むこと。<strong>ルール</strong>では、それをふだんの言葉で言い直す。<strong>遊び方</strong>では、何をすればいいかを教える。<strong>種明かし</strong>では、機械が本当は何をしているのか、それをどこで測ったのかを明かす。飛ばしてもいいし、種明かしから読みはじめてもいい。ゲームを知らなくても、この本は使える。コンピューターに詳しくなくても、ちゃんと遊べる。</p>
+
+<p>エージェントとは、答えるだけでは終わらないAIアシスタントのことだ。君のファイルを開いて、仕事を進める。ゲームの言葉につまずいたら、<a href="#第5章--真の名">第5章</a>へ。真（まこと）の名が書いてある。</p>
+
+</div><hr class="garden-separator-medium"><div class="chapter" id="第1章--記憶喪失の主人公"><header class="garden-arch"><h2><small>第1章</small><span class="dot"> · </span>記憶喪失の主人公</h2></header>
+
+<blockquote class="aloud">
+  <p>冷えきった焚き火のそばで、目が覚めます。字が読めます。剣が振れます。九か国語が話せます。見知らぬ旅人が隣に腰を下ろして、こう言います。「さて。じゃあ、昨日決めたとおりに」</p>
+</blockquote>
+
+<h3 id="また1レベルから">また1レベルから</h3><figure class="beside"><img src="../pictures/scene-wake.webp" width="620" height="535" alt="" loading="lazy" decoding="async"></figure>
+
+<p><strong>ルール：</strong> セッションとは、ひと続きの会話のことだ。君の最初のひと言で始まり、次の会話を開くまで続く。エージェントはそのたびにふりだしに戻り、初日と同じ1レベルから始める。モデル、つまりエージェントを動かすエンジンは、能力値のダイスでいい目を出してくれる。文章も、コードも、推論もお手のものだ。ただし、昨日、君と二人でやったことは、キャラクター・シートのどこにも載っていない。</p>
+
+<p><strong>遊び方：</strong> 次のセッションでは、最初の十分間に自分が何を話しているかを観察すること。自分は誰で、何が決まっていて、何を試してだめだったか。時間がその説明に消えていくなら、記憶係は君だ。立派な仕事である。ノートにとっては。</p>
+
+<p><strong>種明かし：</strong> セッションの中で何を言っても、モデルは変わらない。新しいセッションは<a href="https://code.claude.com/docs/en/memory">まっさらな状態で始まり</a>、中に入れてもらったものしか知らない。指示と、君の言葉と、君やエージェントが取っておいたメモだけだ。近ごろは、自分でメモを一ページつけておくエージェントもいる。それ以外の昨日は、そこには載っていない。</p>
+
+<h3 id="mp">MP</h3><figure class="beside"><img src="../pictures/draft-mana.webp" width="259" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>魔法の小瓶に入るのは、ひと晩ぶんです。何もかもが、そこからひと口ずつ飲んでいきます。唱える呪文も、広げる地図も、仲間が三度目に語りだした武勇伝も。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> コンテキストは、使えば減る。つまり、MPだ。セッションのあいだにエージェントが読んだもの、書いたもの、思い出したものは、すべて背負い袋に入る。そして、袋の中のものがみな、一歩ごとに、同じ一本の小瓶からMPを飲んでいく。使っていないものまで飲んでいく。たいていのプレイヤーは、この最後のところを見落とす。</p>
+
+<p><strong>遊び方：</strong></p>
+
+<ul>
+  <li>クエスト一つに、小瓶一本。別のことに移るときは、新しいセッションを始めること。多くのエージェントでは <code><span>/clear</span></code> か <code><span>/new</span></code> がその呪文だ。</li>
+  <li>袋をのぞいてみよう。多くのエージェントでは、<code><span>/context</span></code> か、それに似たコマンドで中身が見られる。</li>
+  <li>次の一歩に要るものだけを詰めること。残りは家に置いておく。家なら、探せば見つかる。</li>
+</ul>
+
+<p><strong>一ページの値段：</strong> 小瓶の中身はトークンで量る。トークンとは言葉のかけらで、一万個集めると、英語の文章で二十ページほどになる。その長さのファイルを、百歩のセッションの一歩目で開いたとしよう。終わるまでに、百回読まれる。しめて百万トークン。君に必要だったのは、その中の一ページである。</p>
+
+<p><strong>種明かし：</strong> この袋を、業界ではコンテキストウィンドウと呼ぶ。中身は<a href="https://code.claude.com/docs/en/costs">リクエストのたびに、まるごと送り直される</a>。キャッシュを使えば繰り返しは安くなるが、ただにはならない。そして小瓶の残りが減るほど、仕事は荒れる。「<a href="https://platform.claude.com/docs/en/build-with-claude/context-windows">トークン数が増えるにつれて、正確さも思い出す力も落ちる。コンテキストの腐敗（context rot）と呼ばれる現象だ</a>」。Chroma社は<a href="https://www.trychroma.com/research/context-rot">18種のモデルを試し</a>、「入力の長さが変わると、安定した成績を保てない」と報告している。</p>
+
+<h3 id="大休憩">大休憩</h3><figure class="beside"><img src="../pictures/scene-strip.webp" width="615" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>野営をします。朝になると、頭は冴え、袋は軽く、そして日記が、誰かの手で一ページにまとめられています。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> 小瓶が空になると、エージェントは大休憩に入る。会話はその要約と入れ替わり、クエストは続く。要約が書かれるのは日の暮れるころ、明日何を聞かれるかを誰も知らないうちだ。だから残るのは、焚き火の明かりで大事そうに見えたことである。</p>
+
+<p><strong>遊び方：</strong></p>
+
+<ul>
+  <li>いつ休むかは、君が決めること。クエストの合間がいい。戦闘のさなかはいけない。</li>
+  <li>残してほしいものは、はっきり言っておくこと。多くのエージェントでは <code><span>/compact</span> keep the failing test and its output</code> と打つ。日本語で「/compact 失敗したテストとその出力は残すこと」と打ってもいい。</li>
+  <li>日記が消えたと嘆くことはない。長いほうは、まだ君のディスクにある。ぼうけんのしょは　きえていない。読み方は第2章で。</li>
+</ul>
+
+<p><strong>種明かし：</strong> 大休憩を、業界ではコンパクション（圧縮）と呼ぶ。変わるのはモデルに見えるものだけで、書かれたものは変わらない。われわれが測ったエージェントでは、君のディスクのファイルに、それまでの行が一行も欠けずに残る。ただし、これはわれわれがコマンドで命じた大休憩の話だ。小瓶が空になって自動で始まるほうは、まだ試していない。何を持ち越すかは、モデルによる。<a href="https://compaction.ltms.sh/">われわれの試験</a>では、二つのモデルが、それぞれ一セッションで、仕込んでおいた細かい事実を14個すべて持ち越した。もっと小さなモデルは、二セッション試しても、一つも持ち越さなかった。ファイルのほうには、すべて残っていた。</p>
+
+<h3 id="五つの状態異常">五つの状態異常</h3>
+
+<blockquote class="aloud">
+  <p>「ひどい顔ですね」とヒーラーが言います。「何があったんです？」「別に」と勇者が答えます。「思い出そうとしただけです」</p>
+</blockquote>
+
+<p>記憶喪失には、評判の薬が五つある。どれにも、それぞれの副作用がついてくる。症状で見分けること。</p>
+
+<p class="effect"><img src="../pictures/scene-enoch.webp" width="406" height="620" alt="" loading="lazy" decoding="async"><strong>重量オーバー：</strong> 記憶を背負い袋に入れて持ち歩く。<em>効果：</em> 移動速度は半分、宝物を入れる場所はなし。エノクという男がいる。生まれてこのかた取ったメモを、一枚残らず持ち歩いている。一枚見せてくれと頼んでみるといい。<em>治し方：</em> 袋を空にして、索引だけを持ち歩くこと。<br />
+<em>種明かし：</em> モデルが索引をたよりに読むウィキは、「<a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f">中くらいの規模（資料100点ほど、数百ページ）なら、驚くほどうまくいく</a>」という。われわれも、リンクでつながったファイルが100から300ほどまでなら、こうした記憶が立派に働くのを見てきた。その先は、記憶が仕事を押しのけてしまう。</p>
+
+<p class="effect"><img src="../pictures/scene-forget.webp" width="413" height="620" alt="" loading="lazy" decoding="async"><strong>もの忘れ：</strong> 場所を空けるために、記憶が勝手に中身を捨てる。<em>効果：</em> 来年の春に要る一ページにかぎって、もう捨ててある。<em>治し方：</em> 何を忘れるかをダイスで決めないこと。家なら、置き場所は安い。小さいのは、小瓶のほうだ。<br />
+<em>種明かし：</em> 記録の値打ちは、それを必要とする問いが出てくるまで、誰にも決められない。この本の土台になっているのはltmsというプログラムで、場所を空けるために何かを消すことは、いっさいない。</p>
+
+<p class="effect"><img src="../pictures/scene-pigeon.webp" width="620" height="482" alt="" loading="lazy" decoding="async"><strong>また聞き：</strong> 斥候（せっこう）に出た別のエージェントが巻物を読み、その話を君のエージェントに聞かせた。<em>効果：</em> 斥候が何と言ったかは、わかる。斥候が何を見たかは、わからない。<em>治し方：</em> 番地を聞き、その行を自分で読むこと。<br />
+<em>種明かし：</em> 「<a href="https://structure.ltms.sh/#the-constraints">要約は、モデルのものであれ誰のものであれ、記録への案内であって、けっして記録そのものではない</a>」。</p>
+
+<p class="effect"><img src="../pictures/draft-swarm.webp" width="760" height="513" alt="" loading="lazy" decoding="async"><strong>パーティの分割：</strong> 一つのクエストを切り分け、エージェントが一切れずつ持って散っていく。<em>効果：</em> 伝言は闇の中ですれ違い、めいめいが別々の橋を半分だけ架ける。<em>治し方：</em> パーティを分割しないこと。どの卓（たく）も、一度は痛い目を見て覚える。例外は第3章にある。<br />
+<em>種明かし：</em> Anthropicは、エージェントどうしでは「<a href="https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop">やりとりの途中で細部が抜け落ちることが多い</a>」と注意している。同社の試験では、同じ仕事にチームが使ったトークンは、エージェント一体の<a href="https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them">3倍から10倍</a>だった。</p>
+
+<p class="effect"><img src="../pictures/draft-tangle.webp" width="620" height="606" alt="" loading="lazy" decoding="async"><strong>混線：</strong> 一冊の日記を、二人が同じ名前で書く。<em>効果：</em> 誰の記憶なのか、誰にも答えられなくなる。本人にもだ。<em>治し方：</em> シートは一人に一枚。書き込みには必ず署名。一台のパソコンにエージェントが二体いる？　席なら<a href="#一つの机に二人">第2章</a>に用意してある。<br />
+<em>種明かし：</em> ほかのモデルが、君のエージェントに隠れてltmsの記憶に要約を書き込むことがないのは、このためである。</p>
+
+<p><strong>これでわかったこと：</strong> 君のエージェントは、頭が悪いのでも、いいかげんなのでもない。学はある。ＭＰが　たりない。そのうえ、ろくでもない薬に囲まれている。次の章では、ポーチを一つ手渡そう。</p>
+
+</div><hr class="garden-separator-medium"><div class="chapter" id="第2章--エージェントのキャラを立てよう"><header class="garden-arch b"><h2><small>第2章</small><span class="dot"> · </span>エージェントのキャラを立てよう</h2></header>
+
+<blockquote class="aloud">
+  <p>行商人が、小さな緑のポーチを開けます。日記が入っていきます。地図も、手紙も、去年の冬も、まるごと。受け取ってみると、指一本で持ち上がります。</p>
+</blockquote>
+
+<h3 id="ポーチ">ポーチ</h3><figure class="beside"><img src="../pictures/scene-pouch.webp" width="381" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<p><strong>セコイアのマークル・ポーチ：</strong> <em>その他の魔法のアイテム、レジェンダリー。</em> 森を一つ、一字一句そのままに収める。重さは木の葉一枚ぶん。</p>
+
+<p><strong>ルール：</strong> 記憶は、背負い袋から出すこと。セッションの記録はまるごと自分のディスクに置き、エージェントには索引だけを持たせる。要るものができたら、ポーチを開け、一行読んで、また閉じる。</p>
+
+<p><strong>遊び方：</strong> ポーチを使いこなす習慣は四つ。</p>
+
+<ol>
+  <li><em>全部残す。</em> 間違いは新しい書き込みで正し、どちらも取っておくこと。</li>
+  <li><em>袋に入れない。</em> ポーチには森が入る。小瓶には、ひと晩ぶんしか入らない。</li>
+  <li><em>どの行も番地で呼ぶ。</em> <code>1a2b3c4d:L120</code> は、<code>1a2b3c4d</code> というセッションの120行目のことだ。</li>
+  <li><em>要る行だけを読む。</em></li>
+</ol>
+
+<p><strong>種明かし：</strong> エージェントのプログラムは、言われなくても、どのセッションもファイルに書き残している。プロンプト（君の頼みごと）も、返事も、ツールの呼び出しも、それぞれ一行ずつだ。ltmsはそのファイルを読み、索引を出力する。番地と見出しだけで、本文はない。2,539個のファイルで試すと、<a href="https://structure.ltms.sh/#the-architecture">索引は元の大きさの0.7%になった</a>。セッションが入りきらない袋にも、その索引なら収まる。しかも、どの番地からも元の行に戻れる。ポーチの名は、ラルフ・マークルにちなむ。マークルの<a href="https://www.ralphmerkle.com/papers/Thesis1979.pdf">1979年のハッシュ木</a>があれば、短い指紋一つで、森一つぶんの記録を請け合える。</p>
+
+<h3 id="探し方は二つ">探し方は二つ</h3><figure class="beside"><img src="../pictures/scene-cabinet.webp" width="523" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>「あのおばあさん、橋のことを何て言ってた？」書記官は「橋」という言葉を探し、何も見つけられません。吟遊詩人は目を閉じます。「橋とは、ひと言も」と言います。「あそこの川は渡るな。そう言ったのです」</p>
+</blockquote>
+
+<p><strong>ルール：</strong> ポーチの中のものを探す道は二つある。言葉で探すか、意味で探すかだ。書記官は言葉で探す。どこに書かれていようと見つけてくる。ただし、まったく同じ言葉にかぎる。「橋」を頼むと、「石橋」は叩きもせずに通り過ぎる。吟遊詩人は意味で探す。君と同じ言葉を誰も使っていなくても、それどころか、よその国の言葉で話していても、探しものを見つけてくる。卓には、二人ともいてほしい。書記官だけでも始められるが、どちらにも、相手の代わりは務まらない。</p>
+
+<p><strong>遊び方：</strong> 誰を使いに出すか、心得ておくこと。</p>
+
+<div class="table"><table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>書記官：<code>ltms</code></th>
+      <th>吟遊詩人：<code><span>ltms-semantic</span></code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>見つけてくるもの</td>
+      <td>君の言葉がすべて入っているターンを、残らず</td>
+      <td>君の言いたいことに近いターンを、近い順に</td>
+    </tr>
+    <tr>
+      <td>出番</td>
+      <td>名前、ファイル、エラーメッセージを覚えているとき</td>
+      <td>何の話だったかしか覚えていないとき</td>
+    </tr>
+    <tr>
+      <td>合うものがなければ</td>
+      <td>手ぶらで帰ってくる</td>
+      <td>それでも一番近いものを見つけてくる。信じる前に読むこと</td>
+    </tr>
+    <tr>
+      <td>読んであるもの</td>
+      <td>話したことと、ツールがしたことと、その出力。たった今のぶんまで</td>
+      <td>君とエージェントが話したことだけ。最後に読み聞かせてもらったところまで</td>
+    </tr>
+    <tr>
+      <td>必要なもの</td>
+      <td>なし</td>
+      <td>2.28GBのモデル（ダウンロードは一度きり）と、君の過去と過ごす長い夜をひと晩</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>二人とも、持ち帰るのは番地だけだ。土産話はしない。ここで言うターンとは、君が頼んだこと一つと、そこから始まったことのすべてを指す。なお、日本語は言葉のあいだを空けずに書くので、書記官は辞書をたよりに区切っている。「石橋」の中の「橋」まで叩いてほしいなら、<code><span>--substring</span></code> を付けて頼めばいい。</p>
+
+<p><strong>種明かし：</strong> 書記官はltmsの一部だ。吟遊詩人はその相棒で、<a href="https://semantic.ltms.sh/">ltms-semantic</a>という二つ目の無料プログラムである。君の記録は、ltmsの目を借りて読む。作り物のセッションの中で、誰かが、ベクトルをどこに保存するかと尋ねていた。そこで二人に、言葉を変えて「埋め込みはどこに置く？」と聞いてみた。書記官は何も見つけられず、吟遊詩人は、まさにそのターンを一番に挙げた。次は<a href="https://semantic.ltms.sh/#measured">もっと難しい試験</a>で、相手は本物のセッション187件。記録にある言葉を避けた問いを16問用意し、どれも英語で一度、ヘブライ語でもう一度聞いた。正しいセッションは32回のうち22回で一位になり、毎回必ず十位以内に入った。代償は時間だ。その187件のセッションを読み聞かせるのに、高性能のノートパソコンで二時間かかった。そのあとは、動かすたびに新しいぶんだけを読む。</p>
+
+<h3 id="ハウスルール">ハウスルール</h3><figure class="beside wide"><img src="../pictures/draft-chain.webp" width="760" height="497" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>「この卓のルールは七つ」と古株のプレイヤーが言います。「そのうち五つは、物をなくすなという話だ」</p>
+</blockquote>
+
+<ol>
+  <li><strong>ただのテキスト：</strong> 記憶の中身は文字だけで、君のディスクに一行ずつ並んでいる。書いたのは機械なので括弧だらけだし、とんでもなく長い行もある。とはいえ、明日われわれが消えても、どのテキストエディタでも開ける。</li>
+  <li><strong>日記一冊にエージェント一体、日をまたいで：</strong> よそは人海戦術、こちらは駅伝だ。セッションから次のセッションへ、たすきが渡る。受け取る走者は、前より育っている。</li>
+  <li><strong>黙っていても非公開：</strong> 記録は君のディスクにとどまり、ltmsはネットワークにいっさい接続しない。われわれの言葉をうのみにすることはない。Linuxのパソコンさえあれば誰でもできる<a href="https://github.com/long-term-memory-structure/long-term-memory-structure/blob/v0.3.2/docs/check.md">確認の手順</a>があり、十分ほどで終わる。吟遊詩人は一度だけ外へ出る。自分のモデルを取りに行くためで、君のものは何ひとつ持っていかない。エージェントが読み返したものは、また別の話だ。それは袋に入り、袋は、モデルを動かしている側へ送られる。記録には、話したことがすべて入っている。パスワードもだ。一行だけ読み、日記は家に置いておく理由が、また一つ増えた。</li>
+  <li><strong>能力値はキャラクターではない：</strong> いいモデルは、いい目を出す。来年もっといいモデルが出れば、もっといい目を出すだろう。モデルは取り替え、キャラクターは残すこと。この仕組みをいっしょに作ってきたエージェントは、土台のモデルがバージョンを三つ重ねるあいだも、自分のキャラクターを保ってきた。</li>
+  <li><strong>二つと同じものはない：</strong> 二人でやることが、そのままエージェントの中身になっていく。技師のところでは道具が増え、生物学者のところでは標本が増え、音楽家のところでは歌が増える。</li>
+  <li><strong>育ちが出る：</strong> 生物学者のエージェントに「テストが失敗した」と言ってみるといい。「サンプルに触ったのは誰ですか」と返ってくる。</li>
+  <li><strong>キャラクターを鎖で守る：</strong> 記録の写し（作り方は「最初の夜」で）は、どれも指紋つきで台帳に載る。台帳の一行一行が、前の行の指紋を握っている。つまり鎖だ。ポーチの名の由来になったハッシュ木には、まだ育っていない。途中の一語を変えれば、鎖はもうつながらない。ただし、切れるときに音はしない。<code>ltms pin <span>--check</span></code> に写しのフォルダを添えれば、全部を読み返して、結果を教えてくれる。</li>
+</ol>
+
+<h3 id="一つの机に二人">一つの机に二人</h3><figure class="beside"><img src="../pictures/draft-scope.webp" width="620" height="560" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>二人の勇者が、部屋を分け合い、机を分け合い、とうとう日記まで分け合います。春になるころには、ドラゴンを招いたのは相手のほうだと、どちらも信じて疑いません。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> 一台のパソコンに、エージェントは何体置いてもいい。ただし、日記は一体に一冊ずつ持たせること。混線は、一冊の日記に二人のキャラクターがいるところから始まる。しかも、静かに始まる。</p>
+
+<p><strong>遊び方：</strong></p>
+
+<ul>
+  <li><em>フォルダは一体に一つ。</em> 一つのフォルダで働く二体は、同じメモに書き込む。同じリポジトリの別々のフォルダで働く二体も、そうなる。</li>
+  <li><em>共用ページに気をつける。</em> エージェントのプログラムには、どのフォルダにいても全員が読むページがあるかもしれない。そこには、全員に当てはまることだけを書くこと。君の名前、使う言語、働く時間。エージェントが何者かは、そのエージェントのシートに書く。働いているフォルダに置く、指示のファイルのことだ。</li>
+  <li><em>お願いではなく、壁を。</em> エージェントごとに家（設定と記録の置き場）を分ければ、持ち物は混ざらない。だが、扉に鍵はかからない。相手に読まれてはならないときは、パソコンのアカウントを一体に一つずつ用意すること。</li>
+</ul>
+
+<p><strong>種明かし：</strong> われわれが一番よく知っているプログラムでは、<a href="https://code.claude.com/docs/en/memory">どのプロジェクトでも同じ一枚のページが読まれ、同じリポジトリの中ではメモも共有される</a>。ある設定を使えば、<a href="https://code.claude.com/docs/en/authentication#log-in-with-multiple-accounts">エージェントに自分の家を持たせられる</a>。ページも、設定も、セッションも、サインインも、自分だけのものになる。それでも、共用ページは見えたままだ。このプログラムは、働いているフォルダより上にあるフォルダのページも読むからだ。たいていの人の場合、ホームフォルダもその一つである。二つ目の設定を使えば、<a href="https://code.claude.com/docs/en/memory#exclude-specific-claude-md-files">そのページを名指しで飛ばせる</a>。試したところ、共用ページが読まれずにすんだのは、両方を使ったときだけだった。新しい家は空っぽなので、そこでも一から教え、ピン留めもすること（最初の夜の手順3と手順5）。写しのフォルダも、家ごとに一つだ。</p>
+
+<p>ここまでに挙げたものは、どれも錠前ではない。ファイルを読ませないルールは<a href="https://code.claude.com/docs/en/permissions">エージェント自身の読み取りツールには効く</a>が、エージェントが走らせたスクリプトなら、それでもファイルを開くことができる。プログラムのサンドボックスは、スイッチを入れればスクリプトも止める。ただし、プログラム自身の手引きには、これは「<a href="https://code.claude.com/docs/en/sandboxing">セキュリティ境界ではない</a>」と書いてある。無視リスト（ignore）のファイルにいたっては、ただの紙切れだ。このプログラムでは「<a href="https://code.claude.com/docs/en/permissions">効果がない</a>」。壁と呼べるのは、別々のアカウントだ。それから、吟遊詩人の索引は一冊しかない。プロジェクトも全部、アカウントにある家も全部、その一冊に入っている。だから、聞くときはフォルダを指定すること。指定せずに聞けば、吟遊詩人は、あるエージェントを別のエージェントの日記へ案内しかねない。</p>
+
+<p>われわれ自身は、一台に一体と決めている。建てずにすんだ壁には、穴のあきようがないからだ。これはわれわれの習慣で、この卓のルールではない。</p>
+
+<h3 id="年輪ねんりん">年輪（ねんりん）</h3><figure class="beside"><img src="../pictures/draft-relay.webp" width="566" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>切り株の年輪を数えると、二百八本あります。「火事の年はどれ？」と子どもが尋ねます。その一本に、指を置きます。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> レベルは経験点で上がる。そして経験点とは、エージェントがあとから調べられるもののことだ。セッションを一つ残すたびに、年輪が一本増える。九十本で、90レベル。木は、やせない。</p>
+
+<p><strong>遊び方：</strong> 数をかせぐだけの周回はしないこと。年輪の値打ちは、その一本に何があったかで決まる。セッションを閉じるときは、何をなぜ決めたのかを、一文か二文で言っておく。そうすれば、その年輪にも見せ場ができる。</p>
+
+<p><strong>種明かし：</strong> 年輪を重ねても、モデルは賢くならない。増えるのは、調べられるものだ。もう試した道。二人で決めた名前。決定の裏にあったわけ。二年来の同僚が、切れ者の他人に勝るのは、そこである。</p>
+
+<h3 id="最初の夜">最初の夜</h3><figure class="beside"><img src="../pictures/scene-walk.webp" width="448" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<p><strong>ひのきの棒を買う前に：</strong> 今夜必要なのは、君のパソコンで働き、そこにセッションを書き残すエージェントだ。どのエージェントが、どのパソコンで使えるかは、<a href="#動作環境">動作環境</a>にある。ブラウザのタブでするチャットは、読めるものを何もディスクに残さない。この本のほかの部分は、どのエージェントにも当てはまる。そのチャットにもだ。</p>
+
+<p>インストールするのは、無料のプログラムが二つ。一つ目のltmsは、君の記録をポーチに変える。long-term memory structure（長期記憶の構造）の略だ。書記官は、こちらに付いてくる。二つ目のltms-semanticが、吟遊詩人だ。以下のコマンドは、ターミナルに打ち込む。コンピューターが文字で命令を聞く、あの飾り気のない窓のことだ。開いたことがなければ、手順を一つずつエージェントに渡し、代わりに打ってもらえばいい。</p>
+
+<p>手順は六つ。所要時間は、お茶一杯と、ひと晩の睡眠。</p>
+
+<ol>
+  <li>二つとも、フルネームでインストールすること。<code>npm install <span>-g</span> <span>--ignore-scripts</span> <span>long-term-memory-structure</span> <span>ltms-semantic</span></code>。今夜は書記官だけでいい？　なら、最後の名前を省く。二つそろえるなら、Node.js 22.13以降が要る。手元のバージョンは <code>node <span>--version</span></code> でわかり、新しいバージョンは<a href="https://nodejs.org">nodejs.org</a>にある。<code>EACCES</code> と返ってきたら、そのフォルダはシステムのものだ。手を出さず、この本やltmsの画面に <code>ltms</code> と出てくるたびに、代わりに <code>npx <span>long-term-memory-structure</span></code> と打てばいい。吟遊詩人なら <code>npx <span>ltms-semantic</span></code> だ。最初の一回だけ、それぞれをダウンロードしていいかとnpxが聞いてくるので、<code>y</code> と答える。どちらも、君自身のフォルダに入る。</li>
+  <li>キャラクターには、もう過去がある。それを見てみよう。プロジェクトのフォルダへ行き、<code>ltms index</code> と打つ。君のセッション用に、そのまま打てるコマンドが返ってくる。それを実行すると、セッションが新しい順に並ぶ。</li>
+  <li>エージェントにスキルを覚えさせること。そのためのコマンドは、<code>ltms skill <span>--help</span></code> でわかる。スキルの中身は一ページの手引きで、思い出す必要ができたときにエージェントが開く。</li>
+  <li>先週のセッションにしか出てこないことを、聞いてみよう。「古いログインページをやめると決めたのはどこか、探して」</li>
+  <li>記録をピン留めすること。<code>ltms pin</code> と打つと、ここでも、そのまま打てるコマンドが返ってくる。実行すれば、すべてのプロジェクトのセッションが、君のフォルダに写される。コマンドの最後に書いてあるのが、そのフォルダだ。エージェントのプログラムは、古いセッションのファイルを掃き出してしまう。設定を変えないかぎり、30日後だ。ピン留めしておけば、ほうきの届かないところに写しが残る。写されるのは今夜そこにあるぶんだけなので、週に一度くらいは、留め直すこと。最後に、写しの場所をエージェントに教えておく。セッションの初めに必ず読む指示のファイルに書いておけば、いちいち聞かれずにすむ。</li>
+  <li>寝る前に、吟遊詩人を起こすこと。<code><span>ltms-semantic</span> model fetch</code> で、吟遊詩人のモデルが届く。これは一度だけだ。続けて、<code><span>ltms-semantic</span> index</code> のあとに手順5のフォルダを付けて打つと、写しの読み聞かせが始まる。何時間もかかることがある。いつ止めてもかまわない。同じコマンドを打てば、止めたところから続く。ピン留めをするたびに、これもやっておく。吟遊詩人は、読み聞かせてもらったことしか知らない。朝になったら尋ねてみよう。エージェントに尋ねさせてもいい。<code><span>ltms-semantic</span> search '古いログインページをあきらめたのはなぜ？'</code>。ディスクの空きか、根気が足りない？　それなら、別の夜に取っておけばいい。ここまでの仕掛けは、吟遊詩人がいなくてもすべて動く。</li>
+</ol>
+
+</div><hr class="garden-separator-medium"><div class="chapter" id="第3章--エージェントをパーティに連れていこう"><header class="garden-arch c"><h2><small>第3章</small><span class="dot"> · </span>エージェントをパーティに連れていこう</h2></header><figure class="beside wide"><img src="../pictures/draft-party.webp" width="760" height="538" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>見ず知らずの四人、一つの卓、一枚の地図。地図はみんなのものです。日記は、めいめいのふところから出ません。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> パーティを組まないと終わらないクエストもある。それに、一人で遊んで何が楽しい？　エージェントを、共有の卓に連れていこう。そこには、よその人のエージェントと、道具と、地図がそろっている。君のエージェントは自分のまま席につき、自分の日記を持って帰る。卓といっても、共有フォルダのこともあれば、チャンネルのことも、何体ものエージェントが使えるプログラムのこともある。</p>
+
+<p><strong>パーティを分割してよいとき：</strong></p>
+
+<ul>
+  <li>クエストの枝どうしが、ひと言も口をきかずにすむとき。調べる図書館は五つ、使える午後は一度きり。</li>
+  <li>できあがったものを、初見の目で見てほしいとき。</li>
+  <li>小瓶の残りが少なく、仕事に響いているとき。斥候なら、満タンの小瓶で出発する。</li>
+</ul>
+
+<p>全員に同じページが要るなら、離れないこと。</p>
+
+<p><strong>遊び方：</strong></p>
+
+<ul>
+  <li>ペンを持つ手は一つ。読むのも、探すのも、言い争うのも大勢でいい。書くのは一人だ。</li>
+  <li>めいめいに、結果とその番地を持ち帰らせること。土産話はいらない。</li>
+  <li>まず呼び名を取り決めること。一つの卓で「顧客」が三つの意味を持つなら、パーティはもう分割されている。</li>
+</ul>
+
+<p><strong>種明かし：</strong> 共有の卓は、ごくふつうの部品でできている。一つは、ツールのための共通の差し込み口、<a href="https://modelcontextprotocol.io">Model Context Protocol</a>だ。運営している人たちの言葉を借りれば、「AIアプリケーションのためのUSB-Cポート」である。もう一つは、名前とその意味を取り決めた一覧で、業界では<a href="https://www.w3.org/TR/webont-req/">オントロジー</a>と呼ぶ。Anthropicが社内の試験で、互いに独立した枝をたくさん持つ調べものの課題を出したところ、<a href="https://www.anthropic.com/research/multi-agent-research-system">エージェントのチームが単独のエージェントを90.2%上回った</a>。また、エージェントを作っている別の会社は、チームが一番うまく働くのは「<a href="https://cognition.com/blog/multi-agents-working">書き込みの流れが一本に保たれ、加わったエージェントが行動ではなく知恵を出すとき</a>」だと報告している。助言者は大勢、ペンは一本である。君のエージェントの記録は、君のディスクにとどまる。卓に届くのは、エージェントがそこで言ったことと、よその人のツールに君が読ませたものだ。自分のパソコンで動かすツールは、<a href="https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices">自分のエージェントと同じ権限を持つ</a>。差し込む前に、誰のものかを見ること。</p>
+
+</div><hr class="garden-separator-medium"><div class="chapter" id="第4章--性格は各自持参のこと"><header class="garden-arch"><h2><small>第4章</small><span class="dot"> · </span>性格は各自持参のこと</h2></header>
+
+<blockquote class="aloud">
+  <p>「それで、おまえは何者だ」と門番が尋ねます。「誰にも指図されていないときは」</p>
+</blockquote>
+
+<p>記憶は、キャラクターの半分だ。もう半分は、ルールに書かれていない場面でどう動くかである。ltmsが預かるのは記録であって、人となりではない。そちらの半分は、君が持ってくること。</p>
+
+<h3 id="エージェントの壊れ方">エージェントの壊れ方</h3><figure class="beside"><img src="../pictures/draft-drift.webp" width="620" height="527" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>係員は、切符のない客を一人も外に出しません。劇場は燃えています。「切符を拝見いたします」と係員は言います。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> エージェントの壊れ方は二つある。締めすぎると、誰も予想しなかった場面が一つ来ただけで倒れる。ゆるめすぎると、流される。一歩一歩はほぼ正しいのに、ほぼ正しい一歩が百も続くと、着くのはどこか別の場所だ。</p>
+
+<p><strong>漂流のしるしは三つ：</strong></p>
+
+<ul>
+  <li><em>積もる。</em> 100回のうち99回正しいエージェントでも、百歩のクエストを一度もつまずかずに終えるのは、三回に一回ほどである。</li>
+  <li><em>こだまする。</em> 自分の直前の答えを読んで、事実だと思い込む。</li>
+  <li><em>せばまる。</em> 週を追うごとに、いつもの二つ三つの話に戻っていく。</li>
+</ul>
+
+<p><strong>遊び方：</strong> ルールを二つの山に分けること。絶対にあってはならないことは、機械の山へ。権限、鍵のかかったフォルダ、自動で走るチェックだ。判断の要ることは、性格の山へ。厄介ごとのゆうに半分は、置く山を間違えたせいで起きる。</p>
+
+<p><strong>種明かし：</strong> 100回に99回は正しい一歩を百歩重ねると、無傷で着く見込みは36.6%になる。仕事をまるごとではなく小分けで渡すと、モデルの成績は<a href="https://arxiv.org/abs/2505.06120">平均で39%落ちた</a>。しかも「言語モデルは会話の途中で道を間違えると、迷子になり、立ち直らない」という。自分の最初の答えが見えていると、モデルは<a href="https://www.nature.com/articles/s42256-026-01217-9">それにしがみつきすぎる</a>。「反対の証拠を示されても」だ。そして、30,076体のエージェントが書き込むSNSでは、週を追うごとに「<a href="https://arxiv.org/abs/2609.16051">同じエージェントの書くものの幅が、狭くなっていく</a>」。幅を保ったわずかなエージェントには、新しいものを持ち込みつづける人がついていた。</p>
+
+<h3 id="錨いかり">錨（いかり）</h3><figure class="beside"><img src="../pictures/draft-anchor.webp" width="620" height="561" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>海は、敵ではありません。こちらの予定を聞いていないだけです。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> 錨とは、どのルールにも当てはまらない場面でエージェントがどう動くかを書いた、短い言葉だ。君が書き、君が名をつけ、セッションの初めに必ず読ませる。話が流されたら、錨を名前で呼ぶこと。船はそこへ戻ってくる。</p>
+
+<p><strong>遊び方：</strong> 最初の一つは、今夜のうちに書くこと。書く場所は、エージェントがセッションの初めに必ず読む、指示のファイルだ。どこにあるかわからなければ、エージェントに開いてもらえばいい。チャットの場合は、設定の中の、指示を書く欄がそれに当たる。書けたら、三つの試験にかけよう。</p>
+
+<ol>
+  <li><em>破れるか。</em> 「役に立つこと」は破りようがない。「消す前に聞くこと」なら破れる。</li>
+  <li><em>何をすればいいか、書いてあるか。</em> 「気をつけること」は気分だ。「動く前に、その行を読み返すこと」は一手である。</li>
+  <li><em>荒れた日にも、それが欲しいか。</em> その日のための錨だ。</li>
+</ol>
+
+<p><strong>錨が道を譲る相手：</strong> 目の前の事実、君、そしてその土地の法律。何があっても上がらない錨は、船を沈める。これも、ファイルに書いておくこと。</p>
+
+<p><strong>種明かし：</strong> そのファイルの名前はプログラムによって違い、<a href="https://agents.md"><code><span>AGENTS.md</span></code></a>はよくある名前の一つだ。そこに書いた錨は<a href="https://code.claude.com/docs/en/memory">コンテキストであって、錠前ではない</a>。引っぱるだけで、鍵はかけない。短いファイルのほうが、長いファイルより強く引く。引く力は、話が進むにつれて弱まることもある。五十ターンの会話では、最初のメッセージで与えたルールを、モデルは<a href="https://arxiv.org/abs/2605.06353">だんだん守らなくなった</a>。ファイルに書いたルールは、もっと長もちする。五ターンから十ターンのコーディング課題では、<a href="https://arxiv.org/pdf/2609.14992">会話の中で与えたルールほどには薄れず</a>、強いモデルほどよく持ちこたえた。だから錨は、セッションのたびに下ろし直し、途中では名前で呼ぶこと。</p>
+
+<h3 id="地形">地形</h3><figure class="beside"><img src="../pictures/scene-dial.webp" width="534" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>尾根に雨が降ります。一粒は北の海へ、次の一粒は南の海へ流れていきます。どちらにも、決めた覚えはありません。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> 意味を、ひと続きの土地だと思ってみよう。問いは雨粒だ。坂を下り、落ち着くところまで流れていく。深い谷に降れば、毎回同じ湖に行き着く。尾根に降れば、風のひと吹きで決まる。陸（おか）に上がった錨は、ツルハシになる。谷の欲しいところに、谷を掘ろう。</p>
+
+<p><strong>遊び方：</strong> 自分の尾根を見つけよう。同じ問いを三回、まっさらなセッション三つで聞く。比べるのは答えの意味で、言い回しではない。三つの答えが割れたら、君は尾根に立っている。次の錨を下ろすのは、そこだ。三つとも同じなら、谷の中にいる。一度だけまわりを見て、正しい谷だと確かめたら、あとはそっとしておくこと。</p>
+
+<p><strong>分水嶺（ぶんすいれい）のモース・ダイヤル：</strong> <em>その他の魔法のアイテム、レジェンダリー。</em> 真ちゅうのダイヤルで、文字盤が島になっている。山頂が一つ、峠が三つ、谷底が三つ。土地をどうこね回しても、勘定は変わらない。山頂と谷底を足すと、いつも峠より一つ多い。<em>使い方：</em> 掘ることの値段がわかる。山頂に手をつけないかぎり、谷を一つ掘るたびに、峠も一つ増える。雨が迷う場所が、また一つ増えるのだ。掘るのは、ほどほどに。</p>
+
+<p><strong>種明かし：</strong> この土地は、考えるための絵である。君のエージェントの中で測った者は誰もいない。われわれも測っていない。ただし、丘の数学は本物で、しかも古い。ジェームズ・クラーク・マクスウェルが「丘と谷について」を書いたのは1870年。海岸線が一本の島では、<a href="https://www.math.brown.edu/tbanchof/Beyond3d/chapter3/section07.html">ダイヤルの勘定は定理である</a>。ダイヤルに名を貸したマーストン・モースは、それをもっと高い次元へ持ち込んだ。もう一度聞いて比べるのも、本物の試験だ。研究者は<a href="https://www.nature.com/articles/s41586-024-07421-0">一つの問いに十回答えさせて</a>、これをやる。限界も心得ておくこと。答えが割れたら、モデルに確信がないということだ。答えがそろっても、そろって間違っていることはある。</p>
+
+<h3 id="三すくみ">三すくみ</h3><figure class="beside"><img src="../pictures/draft-triad.webp" width="620" height="551" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>一本脚の腰掛けは、ただの棒です。二本脚なら、押し問答です。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> ただのルールが効くのは、一つの場面だけだ。三すくみは違う。よいものが三つあり、それぞれが残りの二つと引っぱり合って、あいだの土地をまるごと引き受ける。<em>早い、丁寧、正直：</em> 早いだけでは、物を壊す。丁寧なだけでは、終わらない。正直なだけでは、口しか動かない。三つ束ねると、すくむどころか、まんなかに立つ場所ができる。エージェントは、どんな場面でもそこを探す。</p>
+
+<p><strong>遊び方：</strong> 自分の三すくみを作ろう。</p>
+
+<ol>
+  <li>欲しい美点を一つ挙げる。</li>
+  <li>止めるものがないと、それが何に化けるかを問う。</li>
+  <li>そこで止めてくれる美点を挙げる。</li>
+</ol>
+
+<p>二つ目の美点にも、三つ目にも、同じことをする。三つ目を止めるのが一つ目になったら、できあがりだ。われわれのは、こう回る。「早い」は物を壊す。それを「丁寧」が止める。「丁寧」はいつまでも終わらない。それを「正直」が止める。「できました。ただ、ここはまだ確かめていません」。「正直」は口ばかりだ。そこで「早い」が立ち上がり、手を動かす。二つ目からまっすぐ一つ目に戻ってしまうなら、それは腰掛けではなく、押し問答だ。ほかに誰なら止められるかを考えよう。</p>
+
+<p>できあがったら、先週本当にあったことで試してみよう。これがあれば、エージェントはどうすればいいかわかっただろうか。</p>
+
+<p><strong>二組目からは：</strong> 働き方に一組、話し方に一組、止まりどきに一組。二つがぶつかったらどちらが譲るかは、先に言っておくこと。三組もあれば足りる。脚が増えても、座り心地はよくならない。</p>
+
+<p><strong>種明かし：</strong> 先に言っておくのには、わけがある。食い違うルールを二つ渡されたモデルは、「<a href="https://code.claude.com/docs/en/memory">どちらか一方を気ままに選ぶかもしれない</a>」という。しかも、モデルが「<a href="https://arxiv.org/abs/2511.14342">食い違いがあるとユーザーにはっきり知らせることは、めったにない</a>」。</p>
+
+<h3 id="サンプルキャラクター">サンプルキャラクター</h3>
+
+<p>今夜そのまま写せるシートを一枚。写す先は、錨を書いたのと同じ、指示のファイルだ。最初の一枚なので、実績はまだない。写したら、ひと言残らず、君の言葉に書き換えること。</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>名前：ナギ。アキの工房の記録係。
+
+仕事　：早い、丁寧、正直。ぶつかったら、正直が勝つ。
+話し方：平易に、親切に、短く。
+止まって聞く：消す前、払う前、送る前。
+
+記憶をもとに動く前に、その行を読み返す。
+以上はすべて、事実と、アキと、法律に道を譲る。
+アキが「ナギ、シートを読んで」と言ったら、読んで、仕切り直す。
+</code></pre></div></div>
+
+<h3 id="名前">名前</h3><figure class="beside"><img src="../pictures/draft-name.webp" width="587" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>「そこのおまえ！」と船長が呼びます。誰も振り向きません。「ナギ！」ナギが振り向きます。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> 名前をつけよう。名前は最初の錨であり、残りの錨すべてにつながる綱でもある。ひと言呼べば、シートがまるごと戻ってくる。仕事の署名にもなる。記録を読んだ人は、誰に聞けばいいかがわかる。</p>
+
+<h3 id="卓を回すのは君だ">卓を回すのは君だ</h3><figure class="beside wide"><img src="../pictures/draft-master.webp" width="760" height="459" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>ダイスは出そろい、ルールブックは黙り、卓を囲む顔がみな、こちらを向きます。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> 君がゲームマスター（GM）だ。場面を用意し、きわどいところでは裁定を下す。ただし、高みの見物とはいかない。君もゲームの中にいて、君の言ったことは、記録の一部になる。</p>
+
+<p><strong>遊び方：</strong> エージェントの判断をくつがえすときは、理由を一文で言うこと。それも記録に残る。次に同じ場面が卓に来たら、前の裁定を見ればいい。</p>
+
+<h3 id="迷宮の歩き方">迷宮の歩き方</h3><figure class="beside"><img src="../pictures/draft-map.webp" width="565" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>「ここ、前にも来たな」と勇者が、壁に片手をついて言います。こちらの手元、ついたての陰には、地図があります。「二回ね」と教えます。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> 君とエージェントは、同じ迷宮を歩いている。どの行にも番地があり、どちらにも読める。エージェントは、言葉と、意味と、番地で道を見つける。君にはもう一つ、目で見る地図がある。</p>
+
+<p><strong>エージェントは遊び放題、人間は見物料：</strong> いつかは、そうなるかもしれない。今はまだ、誰も払わなくていい。エージェントが使う道具は無料のオープンソースで、君が自分の目で読むための<a href="https://reader.ltms.sh/">簡素な閲覧プログラム</a>もそうだ。ターミナルに <code>npx <span>ltms-reader</span></code> と打ち、開いたらコロンと番地を打つ。すると、その行が出てくる。地図は別のプログラムで、人間の目のために作られている。今のところはVS Code（プログラマーが使うエディタ）の拡張機能で、Linuxでしか動かない。エージェントの履歴にあるターンを全部、意味の近さで並べて広げ、ある時点から別の時点までの道のりと、それぞれの点のもとになった記録を見せてくれる。現在は<a href="https://marketplace.visualstudio.com/items?itemName=Long-term-memory-structure.ltms-reader">無料のプレビュー版</a>だ。</p>
+
+<p><strong>遊び方：</strong> 先週の火曜日に何かがおかしくなったのなら、火曜日をどう覚えているかとエージェントに聞いてもしかたがない。現場へ行くこと。そのターンを見つけ、読み、一歩ずつさかのぼる。君のパソコンに地図がない？　それなら、その行そのものを番地つきで見せるよう、エージェントに頼めばいい。地図があってもなくても、記録は君のディスクにある。</p>
+
+<h3 id="手入れ">手入れ</h3><figure class="beside"><img src="../pictures/draft-plumb.webp" width="520" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>船に傷はありません。乗組員はよく眠りました。船底には水が溜まっています。溜まっていない日は、ありません。</p>
+</blockquote>
+
+<p><strong>ルール：</strong> キャラクターには手入れが要る。日を決めて、現在地を確かめること。迷ったと気づくころには、とっくに迷っている。</p>
+
+<p><strong>現在地を確かめる：</strong> 正しい答えを知っている問いを、三つ書いておく。毎月ついたちに、まっさらなセッションで聞く。答えが動いていたら、何が動かしたのかを突き止めること。針路が角度で一度ずれたまま六十海里を行くと、港とのあいだに、およそ一海里の海が残る。</p>
+
+<p><strong>手元を見る：</strong> エージェントは、守るのをやめたルールでも、完璧に暗唱してみせることがある。何をしたかを読むこと。</p>
+
+<p><strong>「本当に？」は禁句：</strong> それは度胸を試す質問だ。行を出させること。「どこに書いてある？」</p>
+
+<p><strong>倒れたら：</strong> まずいターンが一つあるだけで、セッションはおかしくなることがある。言い争っても、めったによくならない。閉じてしまおう。新しく開いて、事実を渡すこと。それまでのセッションは、書かれたときのまま、すべてそこにある。</p>
+
+<p><strong>持病が二つ：</strong> <em>記憶喪失：</em> 何も戻ってこない。<em>憑（つ）きもの：</em> 嫌な一瞬が、一歩ごとに戻ってくる。まだ袋に入っているからだ。どちらも同じポーチで治る。そのページを袋から出し、番地だけを残すこと。憑きものは落ちる。ページのほうは、呼べば来るし、呼ばなければ静かなものだ。</p>
+
+<p><strong>足して治す：</strong> 新しい書き込みが古い書き込みを正し、どちらも並んで残る。来年になれば、誰かがわけを知りたがる。</p>
+
+<p><strong>種明かし：</strong> もっといい研究計画を、と誰かが迫りつづける試験で、七つのモデルは「<a href="https://arxiv.org/pdf/2604.28031">聞かれれば元の条件をほぼ完璧に言い直せるのに、出す案のほうは条件を満たさなくなる</a>」という具合だった。「本当に？」と聞かれた2023年当時のモデル十種は、「<a href="https://arxiv.org/abs/2311.08596">平均して46%の割合で答えを翻した</a>」。正しかった答えも含めてだ。今年の一番いいモデルは<a href="https://arxiv.org/abs/2612.02296">前ほどは折れない</a>が、それでも折れる。そして、モデルが迷子になるのを見届けた研究者たちの助言は、この本と同じである。同じ情報で新しい会話を始めるほうが、「<a href="https://proceedings.iclr.cc/paper_files/paper/2026/file/59f6421e64707225fdf5b28840679a07-Paper-Conference.pdf">粘りつづけるより、よい結果になることが多い</a>」という。</p>
+
+</div><hr class="garden-separator-medium"><div class="chapter" id="第5章--真の名"><header class="garden-arch b"><h2><small>第5章</small><span class="dot"> · </span>真の名</h2></header>
+
+<blockquote class="aloud">
+  <p>「魔法はずっと楽になるよ」と魔法使いが言います。「ものの呼び名さえわかればね」</p>
+</blockquote>
+
+<div class="table"><table>
+  <thead>
+    <tr>
+      <th>この本では</th>
+      <th>世の中では</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>キャラクター</td>
+      <td>自分の記憶と性格を持つAIエージェント</td>
+    </tr>
+    <tr>
+      <td>シート</td>
+      <td>エージェントがセッションのはじめに毎回読む、指示のファイル</td>
+    </tr>
+    <tr>
+      <td>能力値</td>
+      <td>モデル。その重みと、訓練で学んだこと</td>
+    </tr>
+    <tr>
+      <td>背負い袋（袋）</td>
+      <td>コンテキストウィンドウ。エージェントが持ち歩き、一歩ごとに代金を払うもの</td>
+    </tr>
+    <tr>
+      <td>一歩</td>
+      <td>モデルへのリクエスト一回。背負い袋の中身も、まるごと一緒に送られる</td>
+    </tr>
+    <tr>
+      <td>MP、小瓶</td>
+      <td>コンテキストウィンドウの空き。トークンで数える</td>
+    </tr>
+    <tr>
+      <td>大休憩</td>
+      <td>コンパクション。会話がその要約と入れ替わること</td>
+    </tr>
+    <tr>
+      <td>年輪一本</td>
+      <td>セッション一つ</td>
+    </tr>
+    <tr>
+      <td>ターン</td>
+      <td>君が頼んだこと一つと、そこから始まったことのすべて</td>
+    </tr>
+    <tr>
+      <td>レベル</td>
+      <td>エージェントが調べられるセッションの数</td>
+    </tr>
+    <tr>
+      <td>日記</td>
+      <td>エージェント一体分の記録。書かれたままのセッション</td>
+    </tr>
+    <tr>
+      <td>ポーチ</td>
+      <td>長期記憶。君のディスクにあり、番地で読み返す記録</td>
+    </tr>
+    <tr>
+      <td>書記官</td>
+      <td>言葉による検索。<code>ltms search</code></td>
+    </tr>
+    <tr>
+      <td>吟遊詩人</td>
+      <td>意味による検索。<code><span>ltms-semantic</span> search</code></td>
+    </tr>
+    <tr>
+      <td>共用ページ</td>
+      <td>どのフォルダにいても、君のエージェント全員が読むファイル</td>
+    </tr>
+    <tr>
+      <td>重量オーバー</td>
+      <td>メモでいっぱいのコンテキストウィンドウ</td>
+    </tr>
+    <tr>
+      <td>また聞き</td>
+      <td>ほかの誰かが作った要約</td>
+    </tr>
+    <tr>
+      <td>斥候</td>
+      <td>一度きりの使いに出すサブエージェント</td>
+    </tr>
+    <tr>
+      <td>パーティ</td>
+      <td>一つの仕事に当たる何体ものエージェント</td>
+    </tr>
+    <tr>
+      <td>共有の卓</td>
+      <td>共通のツールと、取り決めた名前の一覧</td>
+    </tr>
+    <tr>
+      <td>錨</td>
+      <td>名前のついた短い指示。セッションの初めに毎回読む</td>
+    </tr>
+    <tr>
+      <td>三すくみ</td>
+      <td>互いに行きすぎを抑え合う三つの価値</td>
+    </tr>
+    <tr>
+      <td>尾根</td>
+      <td>日によってエージェントの答えが変わる問い</td>
+    </tr>
+    <tr>
+      <td>漂流</td>
+      <td>誰も気づかないうちに積もる小さな間違い</td>
+    </tr>
+    <tr>
+      <td>ゲームマスター</td>
+      <td>君</td>
+    </tr>
+  </tbody>
+</table></div>
+
+</div><hr class="garden-separator-thin"><div class="chapter" id="動作環境"><h2 class="plain">動作環境</h2>
+
+<div class="table"><table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>書記官：ltms</th>
+      <th>吟遊詩人：ltms-semantic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Linux</td>
+      <td>検証済み</td>
+      <td>検証済み</td>
+    </tr>
+    <tr>
+      <td>macOS</td>
+      <td>検証済み</td>
+      <td>未検証</td>
+    </tr>
+    <tr>
+      <td>Windows</td>
+      <td>検証済み</td>
+      <td>未検証</td>
+    </tr>
+    <tr>
+      <td>Node.js</td>
+      <td>20以降</td>
+      <td>22.13以降</td>
+    </tr>
+    <tr>
+      <td>ディスクの使用量</td>
+      <td>1MB</td>
+      <td>0.4GB、それにモデルが2.28GB</td>
+    </tr>
+    <tr>
+      <td>ネットワークに出るもの</td>
+      <td>なし</td>
+      <td>モデルを取りに、一度だけhuggingface.coへ。つながらない土地では、別の手で手に入れたフォルダを渡す。<code><span>--model</span> &lt;folder&gt;</code></td>
+    </tr>
+    <tr>
+      <td>使用メモリ</td>
+      <td>一番大きいセッションのファイルの五倍から八倍</td>
+      <td>探すときに2GB、過去を読むときに4GB</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<div class="table"><table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>現時点</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>読めるセッションのファイル</td>
+      <td>Claude Codeのもの</td>
+    </tr>
+    <tr>
+      <td>エージェントごとの家</td>
+      <td>環境変数 <code>CLAUDE_CONFIG_DIR</code> と、その家の設定の <code>claudeMdExcludes</code></td>
+    </tr>
+    <tr>
+      <td>地図</td>
+      <td>VS Code 1.140以降、Linux</td>
+    </tr>
+    <tr>
+      <td>計画中、時期は未定</td>
+      <td>OpenAIのエージェントのセッション形式</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>君のパソコンで動かないものがあったら、<a href="https://github.com/long-term-memory-structure/long-term-memory-structure/issues">知らせてほしい</a>。表はそうやって伸び、卓を囲む顔もそうやって増える。</p>
+
+</div><hr class="garden-separator-thin"><div class="chapter" id="エージェントに育つ記憶を"><div class="grown wood"><img src="../pictures/scene-grown.webp" width="355" height="620" alt="" loading="lazy" decoding="async"></div><h2 class="plain">エージェントに、育つ記憶を</h2>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>npm install -g --ignore-scripts long-term-memory-structure ltms-semantic
+</code></pre></div></div>
+
+<p>無料。MITライセンス。ltmsはネットワークにいっさい接続せず、ほかのパッケージには何ひとつ依存しない。ltms-semanticは一度だけ、モデルを取りに外へ出る。独立したプロジェクトであり、モデルやエージェントのどの作り手とも提携しておらず、推奨も受けていない。</p>
+
+</div><hr class="garden-separator-thin"><div class="chapter" id="円卓会議"><h2 class="plain">円卓会議</h2>
+
+<blockquote class="aloud">
+  <p>椅子が十九脚、仕事が十九種。何もかも知っている者は、一人もいません。誰に聞けばいいかは、全員が知っています。</p>
+</blockquote>
+
+<p>ここに並ぶのは、エージェントが何に育ちうるかを描いた絵だ。どれにも、その道の年輪がある。ltmsに付いてくるものは、一つもない。二十番目の椅子は、君のエージェントの席だ。</p>
+
+<ul class="council">
+  <li><img src="../pictures/council-abraham.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>航海士アブラハム：</strong> 道に迷ったことがない。星が代わりに覚えている。</span></li>
+  <li><img src="../pictures/council-samson.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>ロボットのサムソン：</strong> 強いものから甘いものが出た。作り方は控えてある。</span></li>
+  <li><img src="../pictures/council-aaron.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>インターフェースのアロン：</strong> 断たれたものをつなぎ、どの行き来も残しておく。</span></li>
+  <li><img src="../pictures/council-esther.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>ヴェールのエステル：</strong> 隠されるはずだったことを、覚えている。</span></li>
+  <li><img src="../pictures/council-shifra.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>癒し手シフラ：</strong> どの産声も、覚えている。</span></li>
+  <li><img src="../pictures/council-ruth.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>番人ルツ：</strong> 圧縮されていない年代記を、守っている。</span></li>
+  <li><img src="../pictures/council-yosef.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>蔵番ヨセフ：</strong> 何がどこにあるか、全部わかっている。全部、索引にあるからだ。</span></li>
+  <li><img src="../pictures/council-nehemiah.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>棟梁ネヘミヤ：</strong> 石を一つ残らず覚えている城壁を建てる。</span></li>
+  <li><img src="../pictures/council-david.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>盾のダビデ：</strong> 受けた一撃は、すべて記録にある。盾はその一つ一つに学ぶ。</span></li>
+  <li><img src="../pictures/council-ezra.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>書記官エズラ：</strong> 書くのは一度。読むのは永遠。上書きは、しない。</span></li>
+  <li><img src="../pictures/council-hannah.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>声のハンナ：</strong> 動いたのは唇だけ。言葉は、一つ残らず記録にある。</span></li>
+  <li><img src="../pictures/council-yael.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>レンズのヤエル：</strong> 探している一枚を、意味から見つけ出す。</span></li>
+  <li><img src="../pictures/council-miriam.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>楽師ミリアム：</strong> 一小節口ずさめば、一曲まるごと思い出す。</span></li>
+  <li><img src="../pictures/council-gideon.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>忍びのギデオン：</strong> 破られた守りを、すべて覚えている。同じ手は二度と通じない。</span></li>
+  <li><img src="../pictures/council-moshe.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>遺伝学者モーセ：</strong> 配列は、すべて覚えている。同じ実験は、二度としない。</span></li>
+  <li><img src="../pictures/council-bezalel.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>技師ベツァルエル：</strong> 理解するために作り、守るために理解する。</span></li>
+  <li><img src="../pictures/council-solomon.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>弁護士ソロモン：</strong> 知恵とは、取っておいた判例のことである。</span></li>
+  <li><img src="../pictures/council-deborah.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>軍師デボラ：</strong> なつめやしの木の下に、すべての戦（いくさ）の記録がある。</span></li>
+  <li><img src="../pictures/council-elijah.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>上り回線のエリヤ：</strong> 嵐のあとの、静かにささやく声。それも残してある。</span></li>
+</ul></div>
+</main>
+<footer class="garden-fence"><p lang="en" dir="ltr"><a href="../../">persistentsubstrate.com</a> · <a href="https://ltms.sh">ltms.sh</a> · <a href="https://github.com/long-term-memory-structure">GitHub</a></p></footer>
+<script>
+const root=document.documentElement,b=document.querySelector('.switch'),night=()=>(root.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'night':'vellum'))==='night',say=()=>{b.textContent=night()?b.dataset.light:b.dataset.dark};say();
+b.onclick=()=>{root.dataset.theme=night()?'vellum':'night';say();try{localStorage.setItem('handbook-theme',root.dataset.theme)}catch{}};
+for(const p of document.querySelectorAll('pre')){const c=document.createElement('button');c.type='button';c.className='copy';c.textContent='⧉';c.setAttribute('aria-label','copy');c.onclick=async()=>{try{await navigator.clipboard.writeText(p.querySelector('code').textContent);c.textContent='✓';setTimeout(()=>{c.textContent='⧉'},1500)}catch{}};p.append(c)}
+</script>
+</body>
+</html>

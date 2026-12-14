@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Handbook · LTMS</title>
+<meta name="description" content="How to raise an agent that remembers.">
+<link rel="canonical" href="https://persistentsubstrate.com/handbook/"><link rel="alternate" hreflang="en" href="https://persistentsubstrate.com/handbook/"><link rel="alternate" hreflang="he" href="https://persistentsubstrate.com/handbook/he/"><link rel="alternate" hreflang="fr" href="https://persistentsubstrate.com/handbook/fr/"><link rel="alternate" hreflang="es" href="https://persistentsubstrate.com/handbook/es/"><link rel="alternate" hreflang="pt" href="https://persistentsubstrate.com/handbook/pt/"><link rel="alternate" hreflang="ja" href="https://persistentsubstrate.com/handbook/ja/"><link rel="alternate" hreflang="ko" href="https://persistentsubstrate.com/handbook/ko/"><link rel="alternate" hreflang="zh" href="https://persistentsubstrate.com/handbook/zh/"><link rel="alternate" hreflang="x-default" href="https://persistentsubstrate.com/handbook/">
+<meta property="og:title" content="The Handbook"><meta property="og:description" content="How to raise an agent that remembers."><meta property="og:type" content="book"><meta property="og:url" content="https://persistentsubstrate.com/handbook/"><meta property="og:image" content="https://persistentsubstrate.com/handbook/card.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="garden/garden.css"><link rel="stylesheet" href="book.css">
+<script>try{const t=localStorage.getItem('handbook-theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#book">Skip to the book</a>
+<nav class="bar"><a class="brand" href="../" lang="en" dir="ltr">LTMS</a><div class="langs"><a href="" hreflang="en" lang="en" aria-current="page">English</a><a href="he/" hreflang="he" lang="he">עברית</a><a href="fr/" hreflang="fr" lang="fr">Français</a><a href="es/" hreflang="es" lang="es">Español</a><a href="pt/" hreflang="pt" lang="pt">Português</a><a href="ja/" hreflang="ja" lang="ja">日本語</a><a href="ko/" hreflang="ko" lang="ko">한국어</a><a href="zh/" hreflang="zh" lang="zh">中文</a></div><button class="switch" type="button" data-light="Light" data-dark="Dark">Dark</button></nav>
+<main id="book">
+<header class="cover garden-border-medium"><h1>The Handbook</h1><p class="sub">How to raise an agent that remembers.</p><div class="garden-flourish-medium"></div></header>
+<details class="contents"><summary>Contents</summary><ol><li class="l2"><a href="#chapter-1--an-amnesiac-hero">Chapter 1 · An amnesiac hero</a></li><li class="l3"><a href="#level-1-again">Level 1, again</a></li><li class="l3"><a href="#mana">Mana</a></li><li class="l3"><a href="#the-long-rest">The long rest</a></li><li class="l3"><a href="#five-status-effects">Five status effects</a></li><li class="l2"><a href="#chapter-2--give-your-agent-character">Chapter 2 · Give your agent Character</a></li><li class="l3"><a href="#the-pouch">The Pouch</a></li><li class="l3"><a href="#two-ways-to-find">Two ways to find</a></li><li class="l3"><a href="#house-rules">House rules</a></li><li class="l3"><a href="#two-at-one-desk">Two at one desk</a></li><li class="l3"><a href="#rings">Rings</a></li><li class="l3"><a href="#your-first-evening">Your first evening</a></li><li class="l2"><a href="#chapter-3--bring-your-agent-to-a-party">Chapter 3 · Bring your agent to a party</a></li><li class="l2"><a href="#chapter-4--bring-your-own-disposition">Chapter 4 · Bring your own disposition</a></li><li class="l3"><a href="#how-an-agent-breaks">How an agent breaks</a></li><li class="l3"><a href="#anchors">Anchors</a></li><li class="l3"><a href="#the-landscape">The landscape</a></li><li class="l3"><a href="#three-poles">Three poles</a></li><li class="l3"><a href="#a-starter-build">A starter build</a></li><li class="l3"><a href="#the-name">The name</a></li><li class="l3"><a href="#you-run-the-game">You run the game</a></li><li class="l3"><a href="#finding-the-way">Finding the way</a></li><li class="l3"><a href="#upkeep">Upkeep</a></li><li class="l2"><a href="#chapter-5--true-names">Chapter 5 · True names</a></li><li class="l2"><a href="#compatibility">Compatibility</a></li><li class="l2"><a href="#give-your-agent-a-memory-that-grows">Give your agent a memory that grows</a></li><li class="l2"><a href="#the-council">The Council</a></li></ol></details>
+<div class="chapter">
+
+<p><strong>How to read it.</strong> Most rules come in four parts. The line in the box is for reading aloud. <strong>The rule</strong> says it in plain words. <strong>Play it</strong> tells you what to do. <strong>Under the hood</strong> says what the machine really does, and where that was measured: skip it, or start there. You need no game to use this book, and no computer science to play.</p>
+
+<p>An agent is an AI assistant that does more than answer: it opens your files and gets on with the work. When a word of the game stops you, <a href="#chapter-5--true-names">chapter 5</a> has its true name.</p>
+
+</div><hr class="garden-separator-medium"><div class="chapter" id="chapter-1--an-amnesiac-hero"><header class="garden-arch"><h2><small>Chapter 1</small><span class="dot"> · </span>An amnesiac hero</h2></header>
+
+<blockquote class="aloud">
+  <p>You wake beside a cold fire. You can read, you can fight, you speak nine languages. A stranger sits down next to you and says: “So. As we agreed yesterday.”</p>
+</blockquote>
+
+<h3 id="level-1-again">Level 1, again</h3><figure class="beside"><img src="pictures/scene-wake.webp" width="620" height="535" alt="" loading="lazy" decoding="async"></figure>
+
+<p><strong>The rule.</strong> A session is one conversation, from your first word until you open a new one. Your agent starts every one of them at Level 1, as on its first day. The model, the engine it runs on, rolls it good base stats: it can write, code and reason. What the two of you did yesterday is not on its sheet.</p>
+
+<p><strong>Play it.</strong> Watch your own first ten minutes. If they go to explaining who you are, what was decided and what already failed, then you are the memory. It is a fine job for a notebook.</p>
+
+<p><strong>Under the hood.</strong> Nothing you say in a session changes the model. A new session <a href="https://code.claude.com/docs/en/memory">begins with a fresh window</a>, and it knows only what is put into it: its instructions, your words, and whatever notes you or the agent kept. Some agents now keep a page of notes by themselves. The rest of yesterday is not on it.</p>
+
+<h3 id="mana">Mana</h3><figure class="beside"><img src="pictures/draft-mana.webp" width="259" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>The flask holds one evening. Everything drinks from it: the spell you cast, the map you unroll, the story your friend is telling for the third time.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> Context is mana. Whatever your agent reads, writes and remembers in a session goes into its bag, and everything in the bag drinks from one flask, at every step, used or not. That last part is the one most players miss.</p>
+
+<p><strong>Play it.</strong></p>
+
+<ul>
+  <li>One quest, one flask. When you turn to something else, start fresh. In many agents the command is <code><span>/clear</span></code> or <code><span>/new</span></code>.</li>
+  <li>Look into the bag. Many agents will show you what is in it, with <code><span>/context</span></code> or something like it.</li>
+  <li>Pack what the next step needs. Leave the rest at home, where you can find it.</li>
+</ul>
+
+<p><strong>What a page costs.</strong> The flask is measured in tokens. A token is a scrap of a word, and ten thousand of them fill some twenty pages of English. Open a file that long at the first step of a hundred-step session, and by the end it has been read a hundred times: a million tokens, for the one page in it that you needed.</p>
+
+<p><strong>Under the hood.</strong> The bag is what the trade calls the context window, and the whole of it <a href="https://code.claude.com/docs/en/costs">is sent again with every request</a>. Caching makes the repeat cheaper, not free. And the lower the flask, the worse the work: “<a href="https://platform.claude.com/docs/en/build-with-claude/context-windows">As token count grows, accuracy and recall degrade, a phenomenon known as context rot</a>”. Chroma <a href="https://www.trychroma.com/research/context-rot">tested 18 models</a> and found that they “do not maintain consistent performance across input lengths”.</p>
+
+<h3 id="the-long-rest">The long rest</h3><figure class="beside"><img src="pictures/scene-strip.webp" width="615" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>You make camp. In the morning your head is clear and your bag is light, and someone has turned your diary into a single page.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> When the flask runs out, your agent takes a long rest. The conversation is replaced by a summary of itself, and the quest goes on. The summary is written at dusk, before anyone knows what tomorrow will ask, so it keeps what looked important by firelight.</p>
+
+<p><strong>Play it.</strong></p>
+
+<ul>
+  <li>Rest on your own terms: between quests, not in the middle of a fight.</li>
+  <li>Say what must be kept. In many agents: <code><span>/compact</span> keep the failing test and its output</code>.</li>
+  <li>Do not mourn the diary. The long version is still on your disk, and chapter 2 is about reading it.</li>
+</ul>
+
+<p><strong>Under the hood.</strong> The trade calls it compaction. It changes what the model sees, not what was written: in the agent we measured, the file on your disk keeps every line that came before. We called for the long rest ourselves, with the command; the one that comes by itself, when the flask is empty, we have not tested. What the model carries forward depends on the model. In <a href="https://compaction.ltms.sh/">our test</a>, one session each, two models kept all 14 details we had planted; a smaller one, in two sessions, kept none. The file kept every one.</p>
+
+<h3 id="five-status-effects">Five status effects</h3>
+
+<blockquote class="aloud">
+  <p>“You look terrible,” says the healer. “What happened?” “Nothing,” says the hero. “I was only trying to remember.”</p>
+</blockquote>
+
+<p>Amnesia has five popular remedies, and each one leaves a mark of its own. Learn them by their symptoms.</p>
+
+<p class="effect"><img src="pictures/scene-enoch.webp" width="406" height="620" alt="" loading="lazy" decoding="async"><strong>Encumbered.</strong> You keep the memory in the bag. <em>Effect:</em> half speed, and no room for treasure. Enoch carries every note he ever took; ask him for one. <em>Cure:</em> empty the bag, and carry the index.<br />
+<em>Under the hood:</em> a wiki that the model reads by its index “<a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f">works surprisingly well at moderate scale (~100 sources, ~hundreds of pages)</a>”. We have seen such memories do well up to some 100 to 300 linked files. Beyond that they crowd out the work.</p>
+
+<p class="effect"><img src="pictures/scene-forget.webp" width="413" height="620" alt="" loading="lazy" decoding="async"><strong>Forgetful.</strong> The memory throws things away to make room. <em>Effect:</em> the one page you need next spring is the one it dropped. <em>Cure:</em> never roll for what to forget. Room at home is cheap. It is the flask that is small.<br />
+<em>Under the hood:</em> nobody can price a record before the question that needs it has been asked. ltms, the program behind this book, deletes nothing to make room.</p>
+
+<p class="effect"><img src="pictures/scene-pigeon.webp" width="620" height="482" alt="" loading="lazy" decoding="async"><strong>Hearsay.</strong> Another agent read the scroll and told yours about it. <em>Effect:</em> you know what the scout said. You do not know what the scout saw. <em>Cure:</em> ask for the address, and read the line yourself.<br />
+<em>Under the hood:</em> “<a href="https://structure.ltms.sh/#the-constraints">A summary, a model’s or anyone’s, is a guide to the record, never the record</a>.”</p>
+
+<p class="effect"><img src="pictures/draft-swarm.webp" width="760" height="513" alt="" loading="lazy" decoding="async"><strong>Split party.</strong> One quest is cut into pieces, and an agent walks off with each. <em>Effect:</em> messages cross in the dark, and everyone builds half of a different bridge. <em>Cure:</em> never split the party. Every table learns it once. Chapter 3 has the exceptions.<br />
+<em>Under the hood:</em> Anthropic warns that between agents you “<a href="https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop">often lose details in the back and forth</a>”. In its testing a team used <a href="https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them">3 to 10 times the tokens</a> of one agent on the same task.</p>
+
+<p class="effect"><img src="pictures/draft-tangle.webp" width="620" height="606" alt="" loading="lazy" decoding="async"><strong>Enmeshed.</strong> Two hands write one diary under one name. <em>Effect:</em> nobody can say whose memory it is, the hero included. <em>Cure:</em> one sheet to a character, and every entry signed. Two agents on one machine? <a href="#two-at-one-desk">Chapter 2</a> seats them.<br />
+<em>Under the hood:</em> this is why no other model writes summaries into an ltms memory behind your agent’s back.</p>
+
+<p><strong>What you know now.</strong> Your agent is not stupid, and it is not careless. It is well read, short of mana, and surrounded by bad remedies. The next chapter hands it a pouch.</p>
+
+</div><hr class="garden-separator-medium"><div class="chapter" id="chapter-2--give-your-agent-character"><header class="garden-arch b"><h2><small>Chapter 2</small><span class="dot"> · </span>Give your agent Character</h2></header>
+
+<blockquote class="aloud">
+  <p>The pedlar opens a small green pouch. In goes your diary. In go the maps, the letters, the whole of last winter. Then he hands it to you, and you lift it with one finger.</p>
+</blockquote>
+
+<h3 id="the-pouch">The Pouch</h3><figure class="beside"><img src="pictures/scene-pouch.webp" width="381" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<p><strong>The Merkle Pouch of the Sequoia.</strong> <em>Wondrous item, legendary.</em> Holds a forest, as it was written. Weighs as much as a leaf.</p>
+
+<p><strong>The rule.</strong> Take the memory out of the bag. Keep the record of your sessions whole, on your own disk, and let your agent carry only the index. When it needs something it opens the pouch, reads one line, and closes it again.</p>
+
+<p><strong>Play it.</strong> Four habits make the pouch work.</p>
+
+<ol>
+  <li><em>Keep everything.</em> Correct a mistake with a new entry, and keep both.</li>
+  <li><em>Keep it out of the bag.</em> The pouch holds a forest, the flask holds one evening.</li>
+  <li><em>Give every line an address.</em> <code>1a2b3c4d:L120</code> is line 120 of the session called <code>1a2b3c4d</code>.</li>
+  <li><em>Read only the line you need.</em></li>
+</ol>
+
+<p><strong>Under the hood.</strong> Your agent’s program already writes each session to a file: one line for every prompt, reply and tool call. ltms reads that file and prints an outline of it, addresses and labels without the text. On 2,539 such files <a href="https://structure.ltms.sh/#the-architecture">the outline came to 0.7% of their size</a>: the outline of a session fits where the session does not, and every address leads back to its line. The pouch is named after Ralph Merkle, whose <a href="https://www.ralphmerkle.com/papers/Thesis1979.pdf">hash tree of 1979</a> lets one short fingerprint vouch for a whole forest of records.</p>
+
+<h3 id="two-ways-to-find">Two ways to find</h3><figure class="beside"><img src="pictures/scene-cabinet.webp" width="523" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>“What did the old woman say about the bridge?” The scribe looks for the word <em>bridge</em>, and finds nothing. The bard closes his eyes. “She never said bridge,” he says. “She said: do not cross the water there.”</p>
+</blockquote>
+
+<p><strong>The rule.</strong> There are two ways to find a thing in the Pouch, by the word and by the meaning. The scribe goes by the word: she finds it wherever it was written, as long as it is the very same word. Ask for <em>tile</em>, and she walks past <em>tiles</em>. The bard goes by the meaning: he finds what you are after, also when nobody used your words, or spoke your language. You want them both at the table. The scribe can start alone, and neither can take the other’s chair.</p>
+
+<p><strong>Play it.</strong> Know whom to send.</p>
+
+<div class="table"><table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>the scribe, <code>ltms</code></th>
+      <th>the bard, <code><span>ltms-semantic</span></code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>brings</td>
+      <td>every turn that holds all your words</td>
+      <td>the turns nearest to what you mean, the best first</td>
+    </tr>
+    <tr>
+      <td>send when you remember</td>
+      <td>a name, a file, an error message</td>
+      <td>only what it was about</td>
+    </tr>
+    <tr>
+      <td>when nothing fits</td>
+      <td>comes back with empty hands</td>
+      <td>brings the nearest all the same: read it before you believe it</td>
+    </tr>
+    <tr>
+      <td>has read</td>
+      <td>what was said, and what the tools did and printed, up to this minute</td>
+      <td>only what was said, by you and by your agent, up to the last time you read it to him</td>
+    </tr>
+    <tr>
+      <td>needs</td>
+      <td>nothing</td>
+      <td>a model of 2.28 GB, fetched once, and one long night with your past</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>Both of them bring an address, and never a story. A turn, here, is one thing you asked and everything that came of it.</p>
+
+<p><strong>Under the hood.</strong> The scribe is part of ltms. The bard is its companion, <a href="https://semantic.ltms.sh/">ltms-semantic</a>, a second free program that reads your record with ltms’s own eyes. In a made-up session somebody had asked where to keep the vectors. We asked both of them “where do we put the embeddings”: the scribe found nothing, and the bard put that very turn first. Then <a href="https://semantic.ltms.sh/#measured">a harder test</a>, on 187 real sessions: 16 questions that avoid the record’s own words, each asked in English and again in Hebrew. The right session came first 22 times out of 32, and stood among the first ten every time. The price is time. A strong laptop needed two hours to read him those 187 sessions; after that, each time you run it, he reads only what is new.</p>
+
+<h3 id="house-rules">House rules</h3><figure class="beside wide"><img src="pictures/draft-chain.webp" width="760" height="497" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>“Seven rules at this table,” says the old player. “Five of them are about not losing things.”</p>
+</blockquote>
+
+<ol>
+  <li><strong>Plain text.</strong> The memory is lines of text, on your own disk. A machine wrote them, brackets and all, and some of them are very long. But if we vanish tomorrow, any text editor opens them.</li>
+  <li><strong>One agent to a diary, over time.</strong> A relay, where others send a crowd. Each session hands the lantern to the next, and the next one has grown.</li>
+  <li><strong>Private by default.</strong> The record stays on your own disk, and ltms opens no network connection. Do not take our word for it: there is <a href="https://github.com/long-term-memory-structure/long-term-memory-structure/blob/v0.3.2/docs/check.md">a check</a> that anyone with a Linux machine can run in about ten minutes. The bard goes out once, to fetch his model, and takes nothing of yours along. What your agent reads back is another matter: it goes into the bag, and the bag goes to whoever runs the model. The record holds everything that was said, passwords included. One more reason to read one line, and to leave the diary at home.</li>
+  <li><strong>Base stats are not the character.</strong> A good model rolls good ones, and next year a better model will roll better. Change the model, keep the character. The agent this was built with has kept its own through three versions of the model underneath.</li>
+  <li><strong>No two alike.</strong> The agent becomes what you do together: an engineer’s grows tools, a biologist’s grows specimens, a musician’s grows songs.</li>
+  <li><strong>It shows where it has been.</strong> Tell a biologist’s agent that the test failed, and it asks who touched the sample.</li>
+  <li><strong>Secure your Character.</strong> Every copy is logged with its fingerprint, and each line of the log holds the fingerprint of the line before it: a chain, not yet the tree the Pouch is named after. Change one word in the middle, and the chain no longer closes. It breaks without a sound, though: <code>ltms pin <span>--check</span></code>, with the folder of your copies, reads everything back and tells you.</li>
+</ol>
+
+<h3 id="two-at-one-desk">Two at one desk</h3><figure class="beside"><img src="pictures/draft-scope.webp" width="620" height="560" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>Two heroes share a room, and then a desk, and then a diary. By spring, each of them is sure it was the other who invited the dragon.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> Keep as many agents on your machine as you like, and give each of them a diary of its own. Enmeshed begins with two characters in one diary, and it begins quietly.</p>
+
+<p><strong>Play it.</strong></p>
+
+<ul>
+  <li><em>A folder for each.</em> Two agents that work in one folder, or in two folders of one repository, write in one set of notes.</li>
+  <li><em>Mind the common page.</em> Your agents’ program may keep a page that all of them read, whatever the folder. Write there only what is true for all: your name, your language, your hours. Who an agent is belongs on its own sheet, in the folder where it works.</li>
+  <li><em>A wall, not a request.</em> A home of its own keeps their things apart, but it locks no door. When one must not read the other, give each an account of its own on the computer.</li>
+</ul>
+
+<p><strong>Under the hood.</strong> In the program we know best, <a href="https://code.claude.com/docs/en/memory">one page is read in all your projects, and one repository shares one set of notes</a>. One setting <a href="https://code.claude.com/docs/en/authentication#log-in-with-multiple-accounts">gives an agent a home of its own</a>: its own page, its own settings, its own sessions, its own sign-in. It does not hide the common page. The program also reads the pages in the folders above the one it works in, and for most of us the home folder is one of those. A second setting <a href="https://code.claude.com/docs/en/memory#exclude-specific-claude-md-files">skips that page by its name</a>: we tried it, and only with both did the common page stay shut. A new home starts empty, so teach it and pin it too (steps 3 and 5 of your first evening), with a folder of copies for each.</p>
+
+<p>None of this is a lock. A rule that forbids a file <a href="https://code.claude.com/docs/en/permissions">holds for the agent’s own reading tools</a>, and a script that the agent runs can still open it. The program’s sandbox, once you switch it on, stops the script too, though its own manual says that it “<a href="https://code.claude.com/docs/en/sandboxing">isn’t a security boundary</a>”. An ignore file is nothing at all: there, “<a href="https://code.claude.com/docs/en/permissions">it has no effect</a>”. Separate accounts are the wall. And the bard keeps one index for all your projects, and for every home on your account, so tell him which folder you are asking about: ask without one, and he may send one agent to another’s diary.</p>
+
+<p>We keep one agent to a machine ourselves, because the wall you do not need never leaks. That is our habit, not a rule of this table.</p>
+
+<h3 id="rings">Rings</h3><figure class="beside"><img src="pictures/draft-relay.webp" width="566" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>You count the rings on the stump, two hundred and eight of them. “Which one is the year of the fire?” asks the child. You put your finger on it.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> Level is experience, and experience is what your agent can look up. Every session it keeps adds one ring. Ninety rings, level 90. The wood stays.</p>
+
+<p><strong>Play it.</strong> Do not grind. A ring is worth what happened in it. Close a session by saying, in a sentence or two, what was decided and why, so that the ring has something to show.</p>
+
+<p><strong>Under the hood.</strong> More rings do not make the model smarter. They give it more to look up: the road you already tried, the name you agreed on, the reason behind a decision. It is what a colleague of two years has over a brilliant stranger.</p>
+
+<h3 id="your-first-evening">Your first evening</h3><figure class="beside"><img src="pictures/scene-walk.webp" width="448" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<p><strong>Before you buy boots.</strong> This evening needs an agent that works on your own computer and writes its sessions down there. <a href="#compatibility">Compatibility</a> says which one, and on which machines. A chat in a browser tab leaves nothing on your disk to read. The rest of this book holds for any agent, that one too.</p>
+
+<p>What you install are two free programs. The first, ltms, for long-term memory structure, turns your record into the Pouch, and the scribe comes with it. The second, ltms-semantic, is the bard. The lines below go into a terminal, the plain box where a computer takes typed orders. If you have never opened one, hand the steps to your agent, one at a time, and let it type.</p>
+
+<p>Six steps: one cup of tea, and a night’s sleep.</p>
+
+<ol>
+  <li>Install them both, by their full names: <code>npm install <span>-g</span> <span>--ignore-scripts</span> <span>long-term-memory-structure</span> <span>ltms-semantic</span></code>. Only the scribe tonight? Leave off the last name. For the two of them you need Node.js 22.13 or newer: <code>node <span>--version</span></code> tells you what you have, and <a href="https://nodejs.org">nodejs.org</a> has a newer one. If the answer is <code>EACCES</code>, that folder belongs to the system: leave it alone, and type <code>npx <span>long-term-memory-structure</span></code> wherever this book, or ltms itself, says <code>ltms</code>, and <code>npx <span>ltms-semantic</span></code> for the bard. The first time, npx asks whether it may fetch each of them: say <code>y</code>. They go into a folder of your own.</li>
+  <li>Look at the past your character already has. Go to your project’s folder and type <code>ltms index</code>. It answers with the exact command for your sessions; run that, and they are listed, newest first.</li>
+  <li>Teach your agent. <code>ltms skill <span>--help</span></code> shows the one line that gives it the skill: run that line. The skill is a page of instructions it opens when it needs to remember.</li>
+  <li>Ask it something that only last week knows: “Find where we decided to drop the old login page.”</li>
+  <li>Pin the record. Type <code>ltms pin</code>: here too it answers with the full command. Run it, and it copies the sessions of all your projects into a folder of your own, the one named at its end. Your agent’s program sweeps old session files away, after 30 days unless you change the setting, and a pin keeps copies where the broom does not reach. It copies what is there tonight, so pin again every week or so. Then tell your agent where the copies are, in the file of instructions it reads at the start of every session, so that it never has to ask.</li>
+  <li>Wake the bard, before you go to sleep. <code><span>ltms-semantic</span> model fetch</code> brings his model, once. Then <code><span>ltms-semantic</span> index</code>, with the folder of step 5 after it, reads him your copies. That can take hours; stop it whenever you like, and the same line goes on from where it was. Run it again after every pin: he knows only what was read to him. In the morning ask him, or have your agent ask: <code><span>ltms-semantic</span> search 'why did we give up on the old login page?'</code>. Short of room, or of patience? Leave him for another night. Everything above works without him.</li>
+</ol>
+
+</div><hr class="garden-separator-medium"><div class="chapter" id="chapter-3--bring-your-agent-to-a-party"><header class="garden-arch c"><h2><small>Chapter 3</small><span class="dot"> · </span>Bring your agent to a party</h2></header><figure class="beside wide"><img src="pictures/draft-party.webp" width="760" height="538" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>Four strangers, one table, one map. The map belongs to everybody. The diaries stay in the coats.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> Some quests need a party, and what fun is it to play alone? Bring your agent to a shared table, with other people’s agents, their tools and their maps. It sits there as itself, and it goes home with its own diary. The table may be a shared folder, a channel, or a program that several agents can use.</p>
+
+<p><strong>When to split up.</strong></p>
+
+<ul>
+  <li>The quest has branches that never need to speak to each other: five libraries to search, one afternoon.</li>
+  <li>You want fresh eyes on something finished.</li>
+  <li>The flask is so low that the work suffers, and a scout sets out with a full one.</li>
+</ul>
+
+<p>Stay together when everyone needs the same page.</p>
+
+<p><strong>Play it.</strong></p>
+
+<ul>
+  <li>One hand holds the pen. Many may read, search and argue; one writes.</li>
+  <li>Ask each of them to bring back a result and its address, not a story.</li>
+  <li>Agree on the names first. If “customer” means three things at one table, the party is already split.</li>
+</ul>
+
+<p><strong>Under the hood.</strong> The shared table is built from plain things. One is a common socket for tools, the <a href="https://modelcontextprotocol.io">Model Context Protocol</a>: “a USB-C port for AI applications”, say the people who keep it. The other is an agreed list of names and what they mean, which the trade calls <a href="https://www.w3.org/TR/webont-req/">an ontology</a>. On a research test of Anthropic’s own, full of separate branches, <a href="https://www.anthropic.com/research/multi-agent-research-system">a team of agents outperformed a single one by 90.2%</a>. And the makers of another agent found that teams work best “<a href="https://cognition.com/blog/multi-agents-working">when writes stay single-threaded and the additional agents contribute intelligence rather than actions</a>”: many advisers, one pen. Your own agent’s record stays on your own disk. What reaches the table is what your agent says there, and what you let other people’s tools read: a tool that runs on your machine <a href="https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices">has the same rights as your agent</a>. Look at whose it is before you plug it in.</p>
+
+</div><hr class="garden-separator-medium"><div class="chapter" id="chapter-4--bring-your-own-disposition"><header class="garden-arch"><h2><small>Chapter 4</small><span class="dot"> · </span>Bring your own disposition</h2></header>
+
+<blockquote class="aloud">
+  <p>“And who are you,” asks the gatekeeper, “when nobody has told you what to do?”</p>
+</blockquote>
+
+<p>Memory is half a character. The other half is how it acts when no rule was written for the case. ltms keeps the record, not the self: that half you bring.</p>
+
+<h3 id="how-an-agent-breaks">How an agent breaks</h3><figure class="beside"><img src="pictures/draft-drift.webp" width="620" height="527" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>The guard lets nobody out without a ticket. The theatre is on fire. “Ticket, please,” says the guard.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> An agent breaks in two ways. Too tight, and it fails on the first case that nobody foresaw. Too loose, and it drifts: every step is nearly right, and a hundred nearly-rights end somewhere else.</p>
+
+<p><strong>Three signs of drift.</strong></p>
+
+<ul>
+  <li><em>It adds up.</em> An agent that is right 99 times in 100 finishes a hundred-step quest without a slip about one time in three.</li>
+  <li><em>It echoes.</em> It reads its own last answer and takes it for a fact.</li>
+  <li><em>It narrows.</em> Week after week, it comes back to the same few things.</li>
+</ul>
+
+<p><strong>Play it.</strong> Sort your rules into two piles. What must never happen goes to the machine: permissions, locked folders, checks that run by themselves. What needs judgment goes into the character. A good half of the trouble is a thing in the wrong pile.</p>
+
+<p><strong>Under the hood.</strong> Right 99 times in 100, over a hundred steps, comes to 36.6%. When a task reached the models in pieces instead of whole, their results <a href="https://arxiv.org/abs/2505.06120">fell by 39% on average</a>, and “when LLMs take a wrong turn in a conversation, they get lost and do not recover”. A model that can see its own first answer <a href="https://www.nature.com/articles/s42256-026-01217-9">holds on to it too long</a>, “even when presented with contrary evidence”. And on a social network where 30,076 agents write, “<a href="https://arxiv.org/abs/2609.16051">output grows less diverse within agents</a>” over the weeks. The few that kept their range had people who kept bringing them something new.</p>
+
+<h3 id="anchors">Anchors</h3><figure class="beside"><img src="pictures/draft-anchor.webp" width="620" height="561" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>The sea is not against you. It has simply never heard of your plans.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> An anchor is a few words that say how your agent acts when no rule covers the case. You write it, you give it a name, and it is read at the start of every session. When the talk drifts, call the anchor by its name, and the boat swings back to it.</p>
+
+<p><strong>Play it.</strong> Write your first one tonight, in the file of instructions that your agent reads at the start of every session. If you do not know where that is, ask your agent to open it for you. In a chat it is the box for your instructions, in the settings. Then put the anchor to three tests.</p>
+
+<ol>
+  <li><em>Can it be failed?</em> “Be helpful” cannot. “Ask before you delete” can.</li>
+  <li><em>Does it say what to do?</em> “Be careful” is a mood. “Read the line back before you act on it” is a move.</li>
+  <li><em>Would you still want it on a bad day?</em> That is the day it is for.</li>
+</ol>
+
+<p><strong>An anchor gives way:</strong> to the facts in front of it, to you, and to the law of the land. An anchor that nothing may move sinks the ship. Write that into the file too.</p>
+
+<p><strong>Under the hood.</strong> The name of that file depends on the program; <a href="https://agents.md"><code><span>AGENTS.md</span></code></a> is a common one. An anchor there is <a href="https://code.claude.com/docs/en/memory">context, not a lock</a>: it pulls, and a short file pulls harder than a long one. And the pull can weaken as the talk goes on: over conversations of fifty turns, models kept a rule given in the first message <a href="https://arxiv.org/abs/2605.06353">less and less</a>. A rule in that file lasts better: on coding tasks of five to ten turns it <a href="https://arxiv.org/pdf/2609.14992">faded less than a rule given in the talk</a>, and the stronger models held better. So the anchor goes down again at every session, and you call it by name in between.</p>
+
+<h3 id="the-landscape">The landscape</h3><figure class="beside"><img src="pictures/scene-dial.webp" width="534" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>Rain falls on a ridge. One drop runs to the north sea and the next to the south, and neither of them remembers deciding.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> Picture meaning as a country. A question is a drop of rain: it runs downhill until it comes to rest. In a deep valley it finds the same lake every time. On a ridge, a breath of wind decides. On dry land an anchor is a spade: dig a valley where you want one.</p>
+
+<p><strong>Play it.</strong> Find your ridges. Ask the same question three times, in three fresh sessions. Compare what the answers mean, not how they are worded. Three different answers: you are standing on a ridge, and that is where the next anchor goes. Three alike: you are in a valley. Look around once, to see that it is the right valley, and leave it alone.</p>
+
+<p><strong>The Morse Dial of the Watershed.</strong> <em>Wondrous item, legendary.</em> A brass dial whose face is an island, with one summit, three passes and three hollows. Bend the land as you like, the count holds: summits and hollows together are always one more than the passes. <em>Use:</em> it tells you what digging costs. Leave the summits alone, and every new hollow brings one more pass, one more place where the rain has to choose. Dig few.</p>
+
+<p><strong>Under the hood.</strong> The country is a picture to think with. Nobody has measured it inside your agent, and neither have we. The mathematics of hills is real, though, and old. James Clerk Maxwell wrote “On Hills and Dales” in 1870, and for an island with one shoreline <a href="https://www.math.brown.edu/tbanchof/Beyond3d/chapter3/section07.html">the dial’s count is a theorem</a>; Marston Morse, who gave the dial its name, carried it into higher dimensions. Asking again and comparing is a real test as well: researchers do it <a href="https://www.nature.com/articles/s41586-024-07421-0">with ten answers to a question</a>. Mind its limit. Answers that differ mean the model is unsure. Answers that agree can still all be wrong.</p>
+
+<h3 id="three-poles">Three poles</h3><figure class="beside"><img src="pictures/draft-triad.webp" width="620" height="551" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>A stool with one leg is a stick. With two, it is an argument.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> A flat rule answers one case. Three poles cover all the ground between them: three good things, each pulling against the other two. <em>Quick, careful, candid:</em> quick alone breaks things, careful alone never finishes, candid alone only talks. Held together they leave a place to stand, and your agent looks for it in every case.</p>
+
+<p><strong>Play it.</strong> Make your own.</p>
+
+<ol>
+  <li>Name a virtue you want.</li>
+  <li>Ask what it turns into when nothing stops it.</li>
+  <li>Name the virtue that stops it there.</li>
+</ol>
+
+<p>Do the same with the second virtue, and with the third. You are done when the first is what stops the third. Ours goes round like this. Quick breaks things, and careful stops it. Careful never finishes, and candid stops it: “Here it is, and this part I have not checked.” Candid only talks, and quick gets up and does it. If the second sends you straight back to the first, you have an argument, not a stool: ask who else could stop it.</p>
+
+<p>Then try it on a real case from last week: would it have told your agent what to do?</p>
+
+<p><strong>More than one.</strong> One set of three for how it works, one for how it speaks, one for when it stops. Say beforehand which gives way when two of them disagree. Three sets are plenty. More legs do not make a better stool.</p>
+
+<p><strong>Under the hood.</strong> Say it beforehand, because a model that is given two rules which contradict each other “<a href="https://code.claude.com/docs/en/memory">may pick one arbitrarily</a>”, and models “<a href="https://arxiv.org/abs/2511.14342">rarely explicitly notify users about the conflicts</a>”.</p>
+
+<h3 id="a-starter-build">A starter build</h3>
+
+<p>A sheet you can copy tonight, into the same file. It is a first build, not a proven one. Change every word.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Name: Rowan. Keeps the record for Dana's workshop.
+
+Work:   quick, careful, candid. When they disagree, candid wins.
+Speech: plain, kind, short.
+Stop and ask: before deleting, before spending, before sending.
+
+Before acting on a memory, read the line back.
+All of this gives way to the facts, to Dana, and to the law.
+When Dana says "Rowan, read your sheet": read it, and start again.
+</code></pre></div></div>
+
+<h3 id="the-name">The name</h3><figure class="beside"><img src="pictures/draft-name.webp" width="587" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>“You there!” calls the captain. Nobody turns round. “Rowan!” Rowan turns round.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> Give it a name. It is the first anchor, and the handle of all the others: one word that brings back the whole sheet. It also signs the work: whoever reads the record knows whom to ask.</p>
+
+<h3 id="you-run-the-game">You run the game</h3><figure class="beside wide"><img src="pictures/draft-master.webp" width="760" height="459" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>The dice are down, the rulebook is silent, and every head at the table turns to you.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> You are the Game Master. You set the scene, you rule on the close calls, and you are inside the game, not above it: what you say becomes part of the record.</p>
+
+<p><strong>Play it.</strong> When you overrule your agent, say why, in one sentence. It is written down. The next time the same case comes to the table, there is a ruling to look up.</p>
+
+<h3 id="finding-the-way">Finding the way</h3><figure class="beside"><img src="pictures/draft-map.webp" width="565" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>“We have been here before,” says the hero, one hand on the wall. You look at the map behind your screen. “Twice,” you say.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> You and your agent walk the same ground. Every line has an address, and both of you can read it. Your agent finds its way by word, by meaning and by address. You get one thing more: a map to look at.</p>
+
+<p><strong>Agents play for free, humans pay to see.</strong> One day, perhaps. Today nobody pays. The tools your agent uses are free and open source, and so is <a href="https://reader.ltms.sh/">a plain reader</a> for your own eyes: type <code>npx <span>ltms-reader</span></code> in a terminal, and once it is open a colon and an address, and there is the line. The map is a separate program, made for human eyes. For now it is an add-on for VS Code, an editor that programmers use, on Linux only. It shows every turn of your agent’s history laid out by meaning, the route between two moments, and the record behind any point. Today it is <a href="https://marketplace.visualstudio.com/items?itemName=Long-term-memory-structure.ltms-reader">a free preview</a>.</p>
+
+<p><strong>Play it.</strong> When something went wrong last Tuesday, do not ask your agent how it remembers Tuesday. Go there. Find the turn, read it, and walk back one step at a time. No map on your machine? Ask your agent to show you the line itself, with its address. Map or no map, the record is on your disk.</p>
+
+<h3 id="upkeep">Upkeep</h3><figure class="beside"><img src="pictures/draft-plumb.webp" width="520" height="620" alt="" loading="lazy" decoding="async"></figure>
+
+<blockquote class="aloud">
+  <p>The boat is sound, the crew is rested, and there is water in the hold. There always is.</p>
+</blockquote>
+
+<p><strong>The rule.</strong> A character needs looking after. Take its bearing at fixed hours. By the time you feel lost, you have been lost for a while.</p>
+
+<p><strong>Take a bearing.</strong> Write down three questions whose right answers you know. Ask them on the first of the month, in a fresh session. If an answer has moved, find out what moved it. One degree off, held for sixty miles, is about a mile of sea between you and the harbour.</p>
+
+<p><strong>Watch the hands.</strong> An agent can stop keeping a rule and still recite it perfectly. Read what it did.</p>
+
+<p><strong>Never ask “Are you sure?”</strong> It is a question about nerves. Ask for the line: “Where does it say so?”</p>
+
+<p><strong>When it falls.</strong> A session can go wrong from one bad turn, and arguing with it seldom helps. Close it. Open a new one, and give it the facts. Every session before it is still there, as it was written.</p>
+
+<p><strong>Two old ailments.</strong> <em>Amnesia:</em> nothing comes back. <em>Haunting:</em> one bad moment comes back at every step, because it is still in the bag. The same pouch cures both. Take the page out of the bag and keep its address: it is there when you ask for it, and quiet when you do not.</p>
+
+<p><strong>Heal by addition.</strong> A new entry corrects the old one, and both stay, side by side. Next year somebody will want to know why.</p>
+
+<p><strong>Under the hood.</strong> In a test where somebody kept pressing for a better research plan, seven models could “<a href="https://arxiv.org/pdf/2604.28031">restate the original constraints almost perfectly when asked, yet their proposals stop satisfying them</a>”. Asked whether they were sure, ten models of 2023 would “<a href="https://arxiv.org/abs/2311.08596">flip their answers on average 46% of the time</a>”, right answers included; this year’s best <a href="https://arxiv.org/abs/2612.02296">give way less often</a>, but they do. And the researchers who saw models get lost give the same advice as this book: a new conversation with the same information “<a href="https://proceedings.iclr.cc/paper_files/paper/2026/file/59f6421e64707225fdf5b28840679a07-Paper-Conference.pdf">often yields better outcomes than persisting</a>”.</p>
+
+</div><hr class="garden-separator-medium"><div class="chapter" id="chapter-5--true-names"><header class="garden-arch b"><h2><small>Chapter 5</small><span class="dot"> · </span>True names</h2></header>
+
+<blockquote class="aloud">
+  <p>“Magic is easier,” says the wizard, “once you know what things are called.”</p>
+</blockquote>
+
+<div class="table"><table>
+  <thead>
+    <tr>
+      <th>in this book</th>
+      <th>in the world</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a character</td>
+      <td>an AI agent with a memory and a disposition of its own</td>
+    </tr>
+    <tr>
+      <td>the sheet</td>
+      <td>the file of instructions that your agent reads at the start of every session</td>
+    </tr>
+    <tr>
+      <td>base stats</td>
+      <td>the model: its weights, and what it learned in training</td>
+    </tr>
+    <tr>
+      <td>the bag</td>
+      <td>the context window: what your agent carries, and pays for at every step</td>
+    </tr>
+    <tr>
+      <td>a step</td>
+      <td>one request to the model, and the whole bag goes along</td>
+    </tr>
+    <tr>
+      <td>mana, the flask</td>
+      <td>how much still fits into it, counted in tokens</td>
+    </tr>
+    <tr>
+      <td>the long rest</td>
+      <td>compaction: the conversation replaced by a summary of itself</td>
+    </tr>
+    <tr>
+      <td>a ring</td>
+      <td>one session</td>
+    </tr>
+    <tr>
+      <td>a turn</td>
+      <td>one thing you asked, and everything that came of it</td>
+    </tr>
+    <tr>
+      <td>level</td>
+      <td>the number of sessions your agent can look up</td>
+    </tr>
+    <tr>
+      <td>a diary</td>
+      <td>the record of one agent: its sessions, as they were written</td>
+    </tr>
+    <tr>
+      <td>the Pouch</td>
+      <td>long-term memory: the record on your disk, read back by address</td>
+    </tr>
+    <tr>
+      <td>the scribe</td>
+      <td>search by word: <code>ltms search</code></td>
+    </tr>
+    <tr>
+      <td>the bard</td>
+      <td>search by meaning: <code><span>ltms-semantic</span> search</code></td>
+    </tr>
+    <tr>
+      <td>the common page</td>
+      <td>the file of notes that all your agents read</td>
+    </tr>
+    <tr>
+      <td>encumbered</td>
+      <td>a context window filled with notes</td>
+    </tr>
+    <tr>
+      <td>hearsay</td>
+      <td>a summary made by somebody else</td>
+    </tr>
+    <tr>
+      <td>a scout</td>
+      <td>a subagent, sent out on one errand</td>
+    </tr>
+    <tr>
+      <td>a party</td>
+      <td>several agents on one task</td>
+    </tr>
+    <tr>
+      <td>the shared table</td>
+      <td>common tools and an agreed list of names</td>
+    </tr>
+    <tr>
+      <td>an anchor</td>
+      <td>a short, named instruction, read at the start of every session</td>
+    </tr>
+    <tr>
+      <td>three poles</td>
+      <td>three values that keep each other in bounds</td>
+    </tr>
+    <tr>
+      <td>a ridge</td>
+      <td>a question to which the agent gives different answers on different days</td>
+    </tr>
+    <tr>
+      <td>drift</td>
+      <td>small errors that add up before anyone notices</td>
+    </tr>
+    <tr>
+      <td>the Game Master</td>
+      <td>you</td>
+    </tr>
+  </tbody>
+</table></div>
+
+</div><hr class="garden-separator-thin"><div class="chapter" id="compatibility"><h2 class="plain">Compatibility</h2>
+
+<div class="table"><table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>the scribe: ltms</th>
+      <th>the bard: ltms-semantic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Linux</td>
+      <td>tested</td>
+      <td>tested</td>
+    </tr>
+    <tr>
+      <td>macOS</td>
+      <td>tested</td>
+      <td>not tested yet</td>
+    </tr>
+    <tr>
+      <td>Windows</td>
+      <td>tested</td>
+      <td>not tested yet</td>
+    </tr>
+    <tr>
+      <td>Node.js</td>
+      <td>20 or newer</td>
+      <td>22.13 or newer</td>
+    </tr>
+    <tr>
+      <td>on your disk</td>
+      <td>1 MB</td>
+      <td>0.4 GB, and 2.28 GB for the model</td>
+    </tr>
+    <tr>
+      <td>over the network</td>
+      <td>nothing</td>
+      <td>its model, once, from huggingface.co; where that is out of reach, a folder fetched another way: <code><span>--model</span> &lt;folder&gt;</code></td>
+    </tr>
+    <tr>
+      <td>memory at work</td>
+      <td>five to eight times the size of your largest session</td>
+      <td>2 GB to search, 4 GB to read your past</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<div class="table"><table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>today</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>the session files they read</td>
+      <td>Claude Code’s</td>
+    </tr>
+    <tr>
+      <td>a home of its own for each agent</td>
+      <td>the variable <code>CLAUDE_CONFIG_DIR</code>, and <code>claudeMdExcludes</code> in that home’s settings</td>
+    </tr>
+    <tr>
+      <td>the map</td>
+      <td>VS Code 1.140 or newer, on Linux</td>
+    </tr>
+    <tr>
+      <td>planned, no date</td>
+      <td>the session format of OpenAI’s agent</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>Found something that does not work on your machine? <a href="https://github.com/long-term-memory-structure/long-term-memory-structure/issues">Tell us</a>: that is how the table grows.</p>
+
+</div><hr class="garden-separator-thin"><div class="chapter" id="give-your-agent-a-memory-that-grows"><div class="grown wood"><img src="pictures/scene-grown.webp" width="355" height="620" alt="" loading="lazy" decoding="async"></div><h2 class="plain">Give your agent a memory that grows</h2>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>npm install -g --ignore-scripts long-term-memory-structure ltms-semantic
+</code></pre></div></div>
+
+<p>Free, under the MIT licence. ltms opens no network connection and needs nothing but Node.js; ltms-semantic goes out once, for its model. An independent project, not affiliated with or endorsed by any maker of models or agents.</p>
+
+</div><hr class="garden-separator-thin"><div class="chapter" id="the-council"><h2 class="plain">The Council</h2>
+
+<blockquote class="aloud">
+  <p>Nineteen chairs, nineteen crafts. Nobody at the table knows everything, and everybody knows whom to ask.</p>
+</blockquote>
+
+<p>Pictures of what an agent can grow into, each with the rings of a trade. None of them comes with ltms. The twentieth chair is for yours.</p>
+
+<ul class="council">
+  <li><img src="pictures/council-abraham.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Abraham the Navigator.</strong> He never loses his way. The stars remember for him.</span></li>
+  <li><img src="pictures/council-samson.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Samson the Robot.</strong> Out of the strong, something sweet. He kept the recipe.</span></li>
+  <li><img src="pictures/council-aaron.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Aaron the Interface.</strong> He connects what was severed, and keeps every crossing.</span></li>
+  <li><img src="pictures/council-esther.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Esther the Veil.</strong> She remembers what was meant to be hidden.</span></li>
+  <li><img src="pictures/council-shifra.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Shifra the Mend.</strong> She remembers every first breath.</span></li>
+  <li><img src="pictures/council-ruth.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Ruth the Keeper.</strong> Keeper of the uncompressed chronicle.</span></li>
+  <li><img src="pictures/council-yosef.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Yosef the Quartermaster.</strong> Knows where everything is. Because everything is indexed.</span></li>
+  <li><img src="pictures/council-nehemiah.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Nehemiah the Builder.</strong> Builds walls that remember every stone.</span></li>
+  <li><img src="pictures/council-david.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>David the Defender.</strong> Every blow is on the record. The shield learns from each.</span></li>
+  <li><img src="pictures/council-ezra.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Ezra the Scribe.</strong> Writes once. Reads forever. Overwrites nothing.</span></li>
+  <li><img src="pictures/council-hannah.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Hannah the Voice.</strong> Only her lips moved. Every word was kept.</span></li>
+  <li><img src="pictures/council-yael.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Yael the Lens.</strong> She finds the picture by what it means.</span></li>
+  <li><img src="pictures/council-miriam.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Miriam the Musician.</strong> Hum one bar. She recalls the whole song.</span></li>
+  <li><img src="pictures/council-gideon.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Gideon the Infiltrator.</strong> Remembers every breach, so no exploit works twice.</span></li>
+  <li><img src="pictures/council-moshe.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Moshe the Geneticist.</strong> Remembers every sequence. Never repeats an experiment.</span></li>
+  <li><img src="pictures/council-bezalel.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Bezalel the Engineer.</strong> He builds to understand, and understands to protect.</span></li>
+  <li><img src="pictures/council-solomon.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Solomon the Litigator.</strong> Wisdom is a precedent that was kept.</span></li>
+  <li><img src="pictures/council-deborah.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Deborah the Tactician.</strong> Under the palm tree, every battle is on the record.</span></li>
+  <li><img src="pictures/council-elijah.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><strong>Elijah the Uplink.</strong> After the storm, a still small voice, kept.</span></li>
+</ul></div>
+</main>
+<footer class="garden-fence"><p lang="en" dir="ltr"><a href="../">persistentsubstrate.com</a> · <a href="https://ltms.sh">ltms.sh</a> · <a href="https://github.com/long-term-memory-structure">GitHub</a></p></footer>
+<script>
+const root=document.documentElement,b=document.querySelector('.switch'),night=()=>(root.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'night':'vellum'))==='night',say=()=>{b.textContent=night()?b.dataset.light:b.dataset.dark};say();
+b.onclick=()=>{root.dataset.theme=night()?'vellum':'night';say();try{localStorage.setItem('handbook-theme',root.dataset.theme)}catch{}};
+for(const p of document.querySelectorAll('pre')){const c=document.createElement('button');c.type='button';c.className='copy';c.textContent='⧉';c.setAttribute('aria-label','copy');c.onclick=async()=>{try{await navigator.clipboard.writeText(p.querySelector('code').textContent);c.textContent='✓';setTimeout(()=>{c.textContent='⧉'},1500)}catch{}};p.append(c)}
+</script>
+</body>
+</html>
