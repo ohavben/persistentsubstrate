@@ -2,4 +2,23 @@
 User-agent: *
 Allow: /
 
+# The pictures may be found, shown and linked to. They are not for training models.
+# The first name is the shared one (IETF draft-kelley-aipref-training-preference-signal); the others are the makers' own.
+User-agent: __usage_ai-training
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Amazonbot
+Allow: /
+Disallow: /*.png$
+Disallow: /*.jpg$
+Disallow: /*.jpeg$
+Disallow: /*.webp$
+Disallow: /*.avif$
+Disallow: /*.gif$
+Disallow: /*.svg$
+
 Sitemap: https://persistentsubstrate.com/sitemap.xml

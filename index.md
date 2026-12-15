@@ -92,6 +92,6 @@ Nineteen characters, nineteen crafts. The rings behind each one are its level.
 
 Free · MIT · No network · No runtime dependencies · Works with Claude Code
 
-By Ohav Ben Yanai (אוהב בן ינאי): [GitHub](https://github.com/ohavben), [LinkedIn](https://www.linkedin.com/in/ohavb/), [X](https://x.com/ohavbenyanai), [npm](https://www.npmjs.com/~oby1)
+By [Ohav Ben Yanai](https://ohav.ltms.sh/) ([אוהב בן ינאי](https://ohav.ltms.sh/he/)): [GitHub](https://github.com/ohavben), [LinkedIn](https://www.linkedin.com/in/ohavb/), [X](https://x.com/ohavbenyanai), [npm](https://www.npmjs.com/~oby1)
 
 Long-Term Memory Structure is an independent project. It is not affiliated with or endorsed by Anthropic.
