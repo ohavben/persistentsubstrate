@@ -10,7 +10,7 @@
 @font-face{font-family:"Grenze Gotisch";font-weight:800;font-display:swap;src:url(fonts/grenze-gotisch-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
 @font-face{font-family:"IM Fell English";font-weight:400;font-style:italic;font-display:swap;src:url(fonts/im-fell-english-latin-400-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F}
 @font-face{font-family:"JetBrains Mono";font-weight:400;font-display:swap;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
-:root{color-scheme:light;--ground:#f5ecd7;--ground2:#eadbb8;--panel:#fbf5e6;--ink:#2c2415;--soft:#5d4f35;--gold:#8a5c10;--line:#b8924c;--leaf:#4a6b23;--box:#efe2c2;
+:root{color-scheme:light;--ground:#f5ecd7;--ground2:#eadbb8;--panel:#fbf5e6;--ink:#2c2415;--soft:#5d4f35;--gold:#84570f;--line:#b8924c;--leaf:#4a6b23;--box:#efe2c2;
   --text:"Frank Ruhl Libre",Georgia,"Times New Roman",serif;--head:"Grenze Gotisch","Frank Ruhl Libre",serif;--aloud:"IM Fell English","Frank Ruhl Libre",Georgia,serif}
 :root[data-theme=night]{color-scheme:dark;--ground:#0a1812;--ground2:#050d0a;--panel:#10261c;--ink:#e9f1ea;--soft:#a7bcb1;--gold:#ecc977;--line:#7a5418;--leaf:#a6e37f;--box:#143024}
 @media(prefers-color-scheme:dark){:root:not([data-theme=vellum]){color-scheme:dark;--ground:#0a1812;--ground2:#050d0a;--panel:#10261c;--ink:#e9f1ea;--soft:#a7bcb1;--gold:#ecc977;--line:#7a5418;--leaf:#a6e37f;--box:#143024}}

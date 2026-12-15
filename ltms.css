@@ -1,6 +1,6 @@
 /* built from the cards' own table of colours */
-:root{color-scheme:dark;--bg0:#050d0a;--bg1:#0a1812;--bg2:#10261c;--gold:#ecc977;--gold2:#b8862f;--gold3:#7a5418;--parchment:#efe2c2;--mint:#7df2c6;--leaf:#a6e37f;--moss:#5f8f4e;--violet:#a991ff;--amber:#ffb35e;--ember:#ff7b52;--ink:#e9f1ea;--ink-dim:#a7bcb1;--ink-faint:#6f877b;--gold-text:#ecc977;--title-0:#fff2c4;--title-1:#ecc977;--title-2:#b8862f;--title-stroke:#2a1a05;--title-glow-0:#ffb35e;--title-glow-1:.45;--vignette-0:#000;--vignette-1:.55;--panel-0:#0e2219;--panel-1:#07130e;--plate:#06120d;--icon-disc:#0b1d15;--medallion:#06120d;--art-ground:#03080a;--art-shade-0:#000;--art-shade-1:.35;--art-shade-2:.55;--fireflies-0:#a6e37f;--fireflies-1:#7df2c6;--fireflies-2:#ffb35e;--hero-bg-0:#173826;--hero-bg-1:#0a1912;--hero-bg-2:#030806;--reel-bg-0:#14301f;--reel-bg-1:#0a1912;--reel-bg-2:#030806;--hero-shadow-0:#000;--hero-shadow-1:.6;--reel-shadow-0:#000;--reel-shadow-1:.55;--ground-0:#143024;--ground-1:#07120e;--wood:#3a2a12}
-:root[data-theme=vellum]{color-scheme:light;--bg0:#e6d6b0;--bg1:#efe3c6;--bg2:#f7efdc;--gold:#9a6a14;--gold2:#8a6420;--gold3:#5c3f0e;--parchment:#4a3416;--mint:#0b6e52;--leaf:#3b6216;--moss:#4f7a3f;--violet:#5a43c2;--amber:#995200;--ember:#a83a1c;--ink:#1d2a22;--ink-dim:#46564c;--ink-faint:#5f6e64;--gold-text:#5c3f0e;--title-0:#8f6418;--title-1:#6e4a0e;--title-2:#4a3008;--title-stroke:#f7efdc;--title-glow-0:#fffaf0;--title-glow-1:.7;--vignette-0:#5c3f0e;--vignette-1:.25;--panel-0:#fbf6ea;--panel-1:#f3e9d2;--plate:#fbf6ea;--icon-disc:#efe3c6;--medallion:#e6d6b0;--art-ground:#2a2116;--art-shade-0:#000;--art-shade-1:.35;--art-shade-2:.55;--fireflies-0:#9a6a14;--fireflies-1:#8a6420;--fireflies-2:#995200;--hero-bg-0:#fbf6ea;--hero-bg-1:#f3e9d2;--hero-bg-2:#e6d6b0;--reel-bg-0:#fbf6ea;--reel-bg-1:#f3e9d2;--reel-bg-2:#e6d6b0;--hero-shadow-0:#3a2a10;--hero-shadow-1:.35;--reel-shadow-0:#3a2a10;--reel-shadow-1:.35;--ground-0:#fffaf0;--ground-1:#efe1bf;--wood:#c89b52}
+:root{color-scheme:dark;--bg0:#050d0a;--bg1:#0a1812;--bg2:#10261c;--gold:#ecc977;--gold2:#b8862f;--gold3:#7a5418;--parchment:#efe2c2;--mint:#7df2c6;--leaf:#a6e37f;--moss:#5f8f4e;--violet:#a991ff;--amber:#ffb35e;--ember:#ff7b52;--ink:#e9f1ea;--ink-dim:#a7bcb1;--ink-faint:#6f877b;--gold-text:#ecc977;--title-0:#fff2c4;--title-1:#ecc977;--title-2:#b8862f;--title-stroke:#2a1a05;--title-glow-0:#ffb35e;--title-glow-1:.45;--vignette-0:#000;--vignette-1:.55;--panel-0:#0e2219;--panel-1:#07130e;--plate:#06120d;--icon-disc:#0b1d15;--medallion:#06120d;--art-ground:#03080a;--art-shade-0:#000;--art-shade-1:.35;--art-shade-2:.55;--fireflies-0:#a6e37f;--fireflies-1:#7df2c6;--fireflies-2:#ffb35e;--hero-bg-0:#173826;--hero-bg-1:#0a1912;--hero-bg-2:#030806;--reel-bg-0:#14301f;--reel-bg-1:#0a1912;--reel-bg-2:#030806;--hero-shadow-0:#000;--hero-shadow-1:.6;--reel-shadow-0:#000;--reel-shadow-1:.55;--ground-0:#143024;--ground-1:#07120e;--wood:#3a2a12;--link:#7df2c6;--sub:#ecc977}
+:root[data-theme=vellum]{color-scheme:light;--bg0:#e6d6b0;--bg1:#efe3c6;--bg2:#f7efdc;--gold:#9a6a14;--gold2:#8a6420;--gold3:#5c3f0e;--parchment:#4a3416;--mint:#0b6e52;--leaf:#3b6216;--moss:#4f7a3f;--violet:#5a43c2;--amber:#995200;--ember:#a83a1c;--ink:#1d2a22;--ink-dim:#46564c;--ink-faint:#5f6e64;--gold-text:#5c3f0e;--title-0:#8f6418;--title-1:#6e4a0e;--title-2:#4a3008;--title-stroke:#f7efdc;--title-glow-0:#fffaf0;--title-glow-1:.7;--vignette-0:#5c3f0e;--vignette-1:.25;--panel-0:#fbf6ea;--panel-1:#f3e9d2;--plate:#fbf6ea;--icon-disc:#efe3c6;--medallion:#e6d6b0;--art-ground:#2a2116;--art-shade-0:#000;--art-shade-1:.35;--art-shade-2:.55;--fireflies-0:#9a6a14;--fireflies-1:#8a6420;--fireflies-2:#995200;--hero-bg-0:#fbf6ea;--hero-bg-1:#f3e9d2;--hero-bg-2:#e6d6b0;--reel-bg-0:#fbf6ea;--reel-bg-1:#f3e9d2;--reel-bg-2:#e6d6b0;--hero-shadow-0:#3a2a10;--hero-shadow-1:.35;--reel-shadow-0:#3a2a10;--reel-shadow-1:.35;--ground-0:#fffaf0;--ground-1:#efe1bf;--wood:#c89b52;--link:#0a674c;--sub:#6e4a0e}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:6rem;-webkit-text-size-adjust:100%}
@@ -8,7 +8,7 @@ body{margin:0;background:var(--bg0);color:var(--ink);font:400 clamp(1.02rem,.95r
 :root{--bg-tile:url(backgrounds/grove-night.webp)}:root[data-theme=vellum]{--bg-tile:url(backgrounds/grove-vellum.webp)}   /* backgrounds/ (S426): rings and leaves, quiet, no seam */
 body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--bg-tile) 0 0/512px repeat,radial-gradient(ellipse 95% 75% at 50% 32%,var(--bg2),var(--bg1) 58%,var(--bg0))}
 img{display:block;max-width:100%}
-a{color:var(--mint);text-underline-offset:.2em}
+a{color:var(--link);text-underline-offset:.2em}
 :focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
 .page{width:min(100% - clamp(1.2rem,4vw,5rem),84rem);margin-inline:auto}
 .skip{position:absolute;left:1rem;top:-4rem;z-index:9;background:var(--plate);padding:.6rem 1rem;border-radius:0 0 10px 10px}
@@ -36,10 +36,11 @@ a{color:var(--mint);text-underline-offset:.2em}
 .title{margin:0;font:800 clamp(2.5rem,1.5rem + 4.3vw,5rem)/1.04 'Grenze Gotisch',serif;text-wrap:balance;padding-bottom:.08em;background:linear-gradient(var(--title-0),var(--title-1) 45%,var(--title-2));background-clip:text;-webkit-background-clip:text;color:transparent}
 .hero .title{font-size:clamp(3rem,1.6rem + 6vw,6.6rem);line-height:.98}
 .lead{margin:1rem 0 0;max-width:46rem;font:italic 400 clamp(1.25rem,1.08rem + .8vw,1.75rem)/1.42 'IM Fell English',serif;color:var(--parchment);text-wrap:pretty}
-.sub{margin:0 0 1.2rem;font:800 clamp(1.7rem,1.3rem + 1.6vw,2.6rem)/1.1 'Grenze Gotisch',serif;color:var(--gold)}
+.sub{margin:0 0 1.2rem;font:800 clamp(1.7rem,1.3rem + 1.6vw,2.6rem)/1.1 'Grenze Gotisch',serif;color:var(--sub)}
 .install{display:inline-flex;align-items:center;gap:.9rem;max-width:100%;margin-top:1.8rem;font:700 clamp(.78rem,.6rem + .8vw,1.12rem)/1.3 'JetBrains Mono',monospace;color:var(--gold-text);background:var(--plate);border:2.5px solid var(--gold);border-radius:99px;padding:.95rem 1.5rem;cursor:pointer;text-align:left;box-shadow:0 0 22px -6px var(--gold)}
 .install:hover{border-color:var(--mint)}
 .install .pkg{white-space:nowrap}@media(max-width:22rem){.install .pkg{white-space:normal}}   /* on the narrowest phones it may break again, rather than overflow */
+@media(max-width:28rem){.install{flex-direction:column;gap:.45rem;padding:.8rem 1.2rem;border-radius:1.7rem;text-align:center}.install small{min-width:0}}   /* on a telephone "Copy" stands under the command: beside it, it left the button (S428) */
 .install small{font:500 .78rem/1 Oswald,sans-serif;letter-spacing:.08em;color:var(--ink-dim);min-width:3.2em}
 .more{display:inline-block;color:var(--gold-text);margin:1.8rem 0 0 1.2rem;font:500 1rem/1.4 Oswald,sans-serif;letter-spacing:.04em}
 
@@ -59,7 +60,7 @@ section{margin-block:clamp(3.5rem,9vw,8rem)}
 .window img{max-height:100%;min-height:0;width:auto;height:auto;object-fit:contain}
 .window.flush-end{place-items:end end;padding-inline-end:0}   /* a picture cut by its own right edge (draft/name: the wrist) stands on that edge */
 .tile div:last-child{padding:1.15rem 1.35rem 1.4rem}
-.tile h4{margin:0 0 .35rem;font:600 clamp(1.2rem,1.1rem + .4vw,1.42rem)/1.3 Oswald,sans-serif;letter-spacing:.03em;color:var(--gold-text)}
+.tile :is(h3,h4){margin:0 0 .35rem;font:600 clamp(1.2rem,1.1rem + .4vw,1.42rem)/1.3 Oswald,sans-serif;letter-spacing:.03em;color:var(--gold-text)}
 .tile p{margin:0}
 .tile p+p{margin-top:.6rem;font-size:.95em}
 .chapter{margin-top:clamp(2.2rem,5vw,4rem)}
@@ -105,11 +106,12 @@ footer{padding:.6rem 0 2.4rem;font-size:.92rem;color:var(--ink-dim);text-align:c
   .tiles[data-n="1"] p{font-size:1.12em}
 }
 @media (prefers-reduced-motion:no-preference){
-  .hero .scene img{animation:step 1.5s ease-in-out infinite alternate;transform-origin:50% 92%}
-  .hero .young{animation:breathe 3.4s ease-in-out infinite alternate}
+  /* it walks for 4.8 s and stands; it walks on while the pointer is on it. What moves by itself for longer than five seconds needs a way to stop it (WCAG 2.2.2, level A: S428) */
+  .hero .scene img{animation:step 2.4s ease-in-out 2;transform-origin:50% 92%}
+  .hero .scene:hover img{animation:step-on 2.4s ease-in-out infinite}
 }
-@keyframes step{from{transform:rotate(-1.1deg)}to{transform:rotate(1.1deg) translateY(-5px)}}
-@keyframes breathe{from{opacity:.5}to{opacity:1}}
+@keyframes step{25%{transform:rotate(-1.1deg)}75%{transform:rotate(1.1deg) translateY(-5px)}}
+@keyframes step-on{25%{transform:rotate(-1.1deg)}75%{transform:rotate(1.1deg) translateY(-5px)}}
 @media (forced-colors:active){.title{color:CanvasText;background:none}}
 @media print{.bar,.skip{display:none}}
 
