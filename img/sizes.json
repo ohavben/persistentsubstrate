@@ -1,0 +1,270 @@
+{
+ "scene/walk": [
+  794,
+  1100
+ ],
+ "draft/mana": [
+  268,
+  640
+ ],
+ "scene/strip": [
+  635,
+  640
+ ],
+ "scene/enoch": [
+  419,
+  640
+ ],
+ "scene/forget": [
+  406,
+  640
+ ],
+ "draft/swarm": [
+  933,
+  640
+ ],
+ "draft/tangle": [
+  655,
+  640
+ ],
+ "night-item-01-merkle-pouch": [
+  1344,
+  756
+ ],
+ "vellum-item-01-merkle-pouch": [
+  1344,
+  756
+ ],
+ "draft/pack": [
+  673,
+  640
+ ],
+ "draft/relay": [
+  584,
+  640
+ ],
+ "draft/scope": [
+  706,
+  640
+ ],
+ "scene/create": [
+  539,
+  640
+ ],
+ "draft/trades": [
+  924,
+  640
+ ],
+ "draft/chain": [
+  1296,
+  640
+ ],
+ "draft/party": [
+  1708,
+  1040
+ ],
+ "draft/drift": [
+  765,
+  640
+ ],
+ "draft/anchor": [
+  696,
+  640
+ ],
+ "draft/triad": [
+  721,
+  640
+ ],
+ "draft/name": [
+  608,
+  640
+ ],
+ "draft/master": [
+  1095,
+  640
+ ],
+ "night-item-02-morse-dial": [
+  1344,
+  756
+ ],
+ "vellum-item-02-morse-dial": [
+  1344,
+  756
+ ],
+ "draft/map": [
+  577,
+  640
+ ],
+ "scene/cabinet": [
+  518,
+  640
+ ],
+ "draft/plumb": [
+  567,
+  640
+ ],
+ "draft/collapse": [
+  1085,
+  640
+ ],
+ "draft/graft": [
+  637,
+  640
+ ],
+ "night-council-01-abraham": [
+  304,
+  426
+ ],
+ "vellum-council-01-abraham": [
+  304,
+  426
+ ],
+ "night-council-02-samson": [
+  304,
+  426
+ ],
+ "vellum-council-02-samson": [
+  304,
+  426
+ ],
+ "night-council-03-aaron": [
+  304,
+  426
+ ],
+ "vellum-council-03-aaron": [
+  304,
+  426
+ ],
+ "night-council-04-esther": [
+  304,
+  426
+ ],
+ "vellum-council-04-esther": [
+  304,
+  426
+ ],
+ "night-council-05-shifra": [
+  304,
+  426
+ ],
+ "vellum-council-05-shifra": [
+  304,
+  426
+ ],
+ "night-council-06-ruth": [
+  304,
+  426
+ ],
+ "vellum-council-06-ruth": [
+  304,
+  426
+ ],
+ "night-council-07-yosef": [
+  304,
+  426
+ ],
+ "vellum-council-07-yosef": [
+  304,
+  426
+ ],
+ "night-council-08-nehemiah": [
+  304,
+  426
+ ],
+ "vellum-council-08-nehemiah": [
+  304,
+  426
+ ],
+ "night-council-09-david": [
+  304,
+  426
+ ],
+ "vellum-council-09-david": [
+  304,
+  426
+ ],
+ "night-council-10-ezra": [
+  304,
+  426
+ ],
+ "vellum-council-10-ezra": [
+  304,
+  426
+ ],
+ "night-council-11-hannah": [
+  304,
+  426
+ ],
+ "vellum-council-11-hannah": [
+  304,
+  426
+ ],
+ "night-council-12-yael": [
+  304,
+  426
+ ],
+ "vellum-council-12-yael": [
+  304,
+  426
+ ],
+ "night-council-13-miriam": [
+  304,
+  426
+ ],
+ "vellum-council-13-miriam": [
+  304,
+  426
+ ],
+ "night-council-14-gideon": [
+  304,
+  426
+ ],
+ "vellum-council-14-gideon": [
+  304,
+  426
+ ],
+ "night-council-15-moshe": [
+  304,
+  426
+ ],
+ "vellum-council-15-moshe": [
+  304,
+  426
+ ],
+ "night-council-16-bezalel": [
+  304,
+  426
+ ],
+ "vellum-council-16-bezalel": [
+  304,
+  426
+ ],
+ "night-council-17-solomon": [
+  304,
+  426
+ ],
+ "vellum-council-17-solomon": [
+  304,
+  426
+ ],
+ "night-council-18-deborah": [
+  304,
+  426
+ ],
+ "vellum-council-18-deborah": [
+  304,
+  426
+ ],
+ "night-council-19-elijah": [
+  304,
+  426
+ ],
+ "vellum-council-19-elijah": [
+  304,
+  426
+ ],
+ "scene/grown": [
+  367,
+  640
+ ]
+}

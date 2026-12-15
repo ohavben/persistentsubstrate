@@ -19,12 +19,13 @@
 :root:lang(ko){--text:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;--head:"AppleMyungjo","Batang","Noto Serif KR","Noto Serif CJK KR",serif;--aloud:var(--head)}
 :root:lang(zh){--text:"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;--head:"Songti SC","SimSun","Noto Serif SC","Noto Serif CJK SC",serif;--aloud:var(--head)}
 *{box-sizing:border-box}html{scroll-padding-top:4.5rem;-webkit-text-size-adjust:100%}
-body{margin:0;background:radial-gradient(ellipse 120% 60rem at 50% 0,var(--panel),var(--ground) 60%,var(--ground2)) fixed;color:var(--ink);font:400 1.22rem/1.65 var(--text)}
+:root{--bg-tile:url(backgrounds/foliage-vellum.webp)}:root[data-theme=night]{--bg-tile:url(backgrounds/foliage-night.webp)}@media(prefers-color-scheme:dark){:root:not([data-theme=vellum]){--bg-tile:url(backgrounds/foliage-night.webp)}}
+body{margin:0;background:var(--bg-tile) 0 0/512px repeat fixed,radial-gradient(ellipse 120% 60rem at 50% 0,var(--panel),var(--ground) 60%,var(--ground2)) fixed;color:var(--ink);font:400 1.22rem/1.65 var(--text)}
 :lang(ja) body,:lang(ko) body,:lang(zh) body{font-size:1.08rem;line-height:1.85}
 a{color:var(--gold);text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
 .skip:not(:focus){position:absolute;clip-path:inset(50%)}
 .bar{position:sticky;inset-block-start:0;z-index:5;display:flex;align-items:center;gap:1rem;padding:.55rem max(1rem,(100vw - 72rem)/2);background:color-mix(in srgb,var(--ground) 90%,transparent);backdrop-filter:blur(10px);border-block-end:1px solid var(--line);font:400 1rem/1.4 "Frank Ruhl Libre","Noto Sans CJK SC","Noto Sans SC",system-ui,sans-serif}
-.brand{font:800 1.75rem/1 "Grenze Gotisch",serif;text-decoration:none}.langs{flex:1;display:flex;gap:1rem;overflow-x:auto;scrollbar-width:none;white-space:nowrap;justify-content:center}
+.brand{display:inline-flex;align-items:center;gap:.3rem;font:800 1.75rem/1 "Grenze Gotisch",serif;text-decoration:none}.brand img{width:2.3rem;height:2.3rem;margin-block:-.3rem}.langs{flex:1;display:flex;gap:1rem;overflow-x:auto;scrollbar-width:none;white-space:nowrap;justify-content:center}
 .langs a{color:var(--soft);text-decoration:none}.langs a:hover,.langs a[aria-current]{color:var(--gold)}.langs a[aria-current]{font-weight:700}
 .switch{font:inherit;color:var(--gold);background:none;border:1.5px solid var(--line);border-radius:99px;padding:.25rem .9rem;cursor:pointer;white-space:nowrap}
 main{width:min(100% - 2rem,44rem);margin-inline:auto;padding-block:1.6rem 3rem}
@@ -44,6 +45,8 @@ p{margin:0 0 1.05rem;text-wrap:pretty}strong{color:var(--gold);font-weight:700}l
 .aloud{position:relative;margin:1.2rem 0 1.5rem;padding:1.15rem 1.5rem;background:var(--box);border-radius:14px;border-inline-start:5px solid var(--line);font:italic 400 1.42rem/1.5 var(--aloud);display:flow-root}.aloud p{margin:0}
 :lang(ja) .aloud,:lang(ko) .aloud,:lang(zh) .aloud{font-size:1.18rem;line-height:1.8}:lang(he) .aloud{font-size:1.36rem}
 .beside{float:inline-end;width:min(46%,17rem);margin:.2rem 0 1rem;margin-inline-start:1.6rem}.beside.wide{width:min(56%,22rem)}.beside img,.effect img{display:block;width:100%;height:auto;max-height:22rem;object-fit:contain;filter:drop-shadow(0 8px 10px rgb(0 0 0/.22))}
+.beside.flush-end img{object-position:100% 100%}[dir=rtl] .beside.flush-end img{transform:scaleX(-1)}
+.plate{clear:both;margin:1.8rem 0 2.2rem}.plate img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 12px 28px -14px rgb(0 0 0/.45)}
 .effect{clear:both;display:flow-root}.effect img{float:inline-end;width:min(38%,12rem);max-height:14rem;margin:.1rem 0 .6rem;margin-inline-start:1.3rem}
 code{font:.84em/1.5 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;background:color-mix(in srgb,var(--line) 16%,transparent);border-radius:5px;padding:.08em .32em;overflow-wrap:anywhere;direction:ltr;unicode-bidi:isolate}code span{white-space:nowrap}
 pre{position:relative;margin:1.2rem 0;padding:1.1rem 3rem 1.1rem 1.2rem;background:var(--box);border:1px solid var(--line);border-radius:12px;overflow-x:auto;clear:both}pre code{background:none;padding:0;white-space:pre-wrap;overflow-wrap:break-word;unicode-bidi:plaintext;direction:inherit;display:block}

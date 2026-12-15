@@ -1,0 +1,23 @@
+/* woods.css: frames of branches out of Ohav's woodland kit (15.12.2026), in four weights. Written by woods/build.py
+   from the kit's pieces; change those, not this file. --woods: 1 shows each piece at half its drawn size. */
+:root { --woods: 1; }
+.woods-extra-thin { position: relative; padding: calc(var(--woods) * 54.4px) calc(var(--woods) * 54.4px);
+  background-image: url(extra_thin-top_left.webp), url(extra_thin-top_right.webp), url(extra_thin-bottom_left.webp), url(extra_thin-bottom_right.webp), url(extra_thin-horizontal.webp), url(extra_thin-horizontal-far.webp), url(extra_thin-vertical.webp), url(extra_thin-vertical-far.webp);
+  background-position: left top, right top, left bottom, right bottom, center top, center bottom, left center, right center;
+  background-size: calc(var(--woods) * 104.0px) auto, calc(var(--woods) * 86.0px) auto, calc(var(--woods) * 86.0px) auto, calc(var(--woods) * 58.5px) auto, auto calc(var(--woods) * 34.0px), auto calc(var(--woods) * 34.0px), calc(var(--woods) * 34.0px) auto, calc(var(--woods) * 34.0px) auto;
+  background-repeat: no-repeat; }
+.woods-thin { position: relative; padding: calc(var(--woods) * 55.2px) calc(var(--woods) * 52.8px);
+  background-image: url(thin-top_left.webp), url(thin-top_right.webp), url(thin-bottom_left.webp), url(thin-bottom_right.webp), url(thin-horizontal.webp), url(thin-horizontal-far.webp), url(thin-vertical.webp), url(thin-vertical-far.webp);
+  background-position: left top, right top, left bottom, right bottom, center top, center bottom, left center, right center;
+  background-size: calc(var(--woods) * 129.5px) auto, calc(var(--woods) * 106.0px) auto, calc(var(--woods) * 106.5px) auto, calc(var(--woods) * 73.0px) auto, auto calc(var(--woods) * 33.0px), auto calc(var(--woods) * 33.0px), calc(var(--woods) * 33.0px) auto, calc(var(--woods) * 33.0px) auto;
+  background-repeat: no-repeat; }
+.woods-medium { position: relative; padding: calc(var(--woods) * 67.0px) calc(var(--woods) * 52.8px);
+  background-image: url(medium-top_left.webp), url(medium-top_right.webp), url(medium-bottom_left.webp), url(medium-bottom_right.webp), url(medium-horizontal.webp), url(medium-horizontal-far.webp), url(medium-vertical.webp), url(medium-vertical-far.webp);
+  background-position: left top, right top, left bottom, right bottom, center top, center bottom, left center, right center;
+  background-size: calc(var(--woods) * 158.0px) auto, calc(var(--woods) * 130.0px) auto, calc(var(--woods) * 130.5px) auto, calc(var(--woods) * 89.0px) auto, auto calc(var(--woods) * 33.0px), auto calc(var(--woods) * 33.0px), calc(var(--woods) * 33.0px) auto, calc(var(--woods) * 33.0px) auto;
+  background-repeat: no-repeat; }
+.woods-wide { position: relative; padding: calc(var(--woods) * 76.3px) calc(var(--woods) * 56.8px);
+  background-image: url(wide-top_left.webp), url(wide-top_right.webp), url(wide-bottom_left.webp), url(wide-bottom_right.webp), url(wide-horizontal.webp), url(wide-horizontal-far.webp), url(wide-vertical.webp), url(wide-vertical-far.webp);
+  background-position: left top, right top, left bottom, right bottom, center top, center bottom, left center, right center;
+  background-size: calc(var(--woods) * 180.0px) auto, calc(var(--woods) * 147.0px) auto, calc(var(--woods) * 148.0px) auto, calc(var(--woods) * 101.5px) auto, auto calc(var(--woods) * 35.5px), auto calc(var(--woods) * 35.5px), calc(var(--woods) * 35.5px) auto, calc(var(--woods) * 35.5px) auto;
+  background-repeat: no-repeat; }
