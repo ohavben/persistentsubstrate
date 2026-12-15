@@ -39,6 +39,7 @@ a{color:var(--mint);text-underline-offset:.2em}
 .sub{margin:0 0 1.2rem;font:800 clamp(1.7rem,1.3rem + 1.6vw,2.6rem)/1.1 'Grenze Gotisch',serif;color:var(--gold)}
 .install{display:inline-flex;align-items:center;gap:.9rem;max-width:100%;margin-top:1.8rem;font:700 clamp(.78rem,.6rem + .8vw,1.12rem)/1.3 'JetBrains Mono',monospace;color:var(--gold-text);background:var(--plate);border:2.5px solid var(--gold);border-radius:99px;padding:.95rem 1.5rem;cursor:pointer;text-align:left;box-shadow:0 0 22px -6px var(--gold)}
 .install:hover{border-color:var(--mint)}
+.install .pkg{white-space:nowrap}@media(max-width:22rem){.install .pkg{white-space:normal}}   /* on the narrowest phones it may break again, rather than overflow */
 .install small{font:500 .78rem/1 Oswald,sans-serif;letter-spacing:.08em;color:var(--ink-dim);min-width:3.2em}
 .more{display:inline-block;color:var(--gold-text);margin:1.8rem 0 0 1.2rem;font:500 1rem/1.4 Oswald,sans-serif;letter-spacing:.04em}
 
