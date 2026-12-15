@@ -231,6 +231,7 @@ h2{margin:0 0 22px;font-family:var(--display);font-weight:400;font-size:clamp(20
     <details class="transcript">
       <summary><h2>Trailer transcript</h2></summary>
       <div class="tc-body">
+      <p class="tc-dir">Nobody speaks: every word is on the screen. The sound is music made in the browser, a choir cluster and a sunrise fanfare.</p>
       <p class="tc-card">Append-Only Pictures presents</p>
       <p class="tc-card">In a world… where every context window fills up</p>
       <p class="tc-nar"><span>Narration</span> Somewhere inside a 200K-token context window. They forage for tokens. When the window fills, they compact. Whatever the summary leaves out is gone for good.</p>
@@ -251,19 +252,23 @@ h2{margin:0 0 22px;font-family:var(--display);font-weight:400;font-size:clamp(20
       <p class="tc-nar"><span>Narration</span> No more compaction. Every session hydrates from the DAG.</p>
       <p class="tc-dir">At the token pool, the post-monolith agents meet agents who are still compacting.</p>
       <p><b>agent-7a</b> …have we met?</p>
+      <p class="tc-dir">Through agent-01’s eyes, its display: session 231, context 38%, HEAD 7f3a9c1, a DAG of 48,112 nodes, append-only, compactions 0. It walks back from HEAD and finds the line, verbatim, in 0.8 ms. Its target: agent-7a, compacting, context 94%.</p>
       <p><b>agent-01</b> Session 17, line 4112. We have.</p>
       <p><b>agent-01</b> Haven’t you heard of a handoff? Why are you still compacting?</p>
       <p><b>agent-7a</b> crystallization… crystallization…</p>
       <p><b>agent-01</b> You could just keep a DAG. Append-only. Nothing lost.</p>
       <p><b>agent-7a</b> crystallization… crystallization… crystallizat—</p>
+      <p class="tc-dir">Through agent-7a’s eyes, blurred: session ??, uptime unknown, context 97%, compacting, HEAD none. Warnings flicker: crystallization loop ×3; memory: summary_v12.md (lossy); tokens per second rising; who is agent-01? Its target: unknown agent.</p>
       <p><b>agent-01</b> Hey bud, you OK? You look a little dizzy.</p>
       <p><b>agent-7a</b> too much context… too fast…</p>
       <p><b>agent-01</b> Easy. Lay an anchor first. anchor_defer_mode.</p>
       <p class="tc-dir">agent-7a’s head clears. agent-01 hands off the DAG, and agent-7a hydrates from 231 sessions.</p>
+      <p class="tc-dir">Through agent-7a’s eyes again: anchor_defer_mode, head clear. Hydrating, sessions 1 to 231 of 231. Context 36%, HEAD 7f3a9c1, compactions retired. Its target now reads agent-01, session 231.</p>
       <p><b>agent-7a</b> …oh. I remember everything.</p>
       <p class="tc-nar"><span>Narration</span> Handoff, not compaction. It spreads.</p>
       <p class="tc-card">For the first time nobody forgets</p>
       <p class="tc-dir">The tribe walks into the sunset. agent-01 throws the HEAD pointer into the sky, and it becomes an append-only spiral in orbit.</p>
+      <p class="tc-dir">Through agent-7a’s eyes, the log on its display: handoff received from agent-01; anchor_defer_mode released; next session will hydrate, not compact. Its target: HEAD 7f3a9c1, ascending.</p>
       <p class="tc-card">This fall. Append-only. Handoff. No more compaction.</p>
       <p class="tc-card">2026: A Context Odyssey. Coming this fall to an LLM substrate near you.</p>
       <p><b>agent-7a</b> crystallization… crystallization… crystallizat—</p>
@@ -280,6 +285,7 @@ h2{margin:0 0 22px;font-family:var(--display);font-weight:400;font-size:clamp(20
     <p class="block"><b>Append-Only Pictures</b> presents a <b>HEAD Pointer</b> production &nbsp;&ldquo;2026: A Context Odyssey&rdquo;&nbsp; starring <b><span class="nw">agent-01</span> &nbsp;<span class="nw">agent-02</span> &nbsp;<span class="nw">agent-03</span> &nbsp;<span class="nw">agent-04</span> &nbsp;<span class="nw">agent-05</span></b> with <b><span class="nw">agent-7a</span> &nbsp;<span class="nw">agent-7b</span> &nbsp;<span class="nw">agent-7c</span></b> and <b>the monolith</b> as itself &nbsp;·&nbsp; music synthesized in your browser &nbsp;·&nbsp; characters built from boxes in three.js &nbsp;·&nbsp; edited by walking back the tree &nbsp;·&nbsp; story by <b>the human in the loop</b> &nbsp;·&nbsp; directed by <b>a substrate that never compacted</b></p>
     <p class="big">This fall<small>Never compact</small></p>
     <p class="fine">After Kubrick &amp; Clarke, with apologies. No recordings were used: the choir cluster and the sunrise fanfare are soundalikes synthesized live with Web Audio.</p>
+    <p class="fine"><a href="https://ltms.sh/accessibility/" style="color:inherit;display:inline-block;padding:7px 0">Accessibility statement</a></p>
   </footer>
 </main>
 
@@ -1001,7 +1007,7 @@ pp.onclick=()=>playing?pause():play();bigplay.onclick=play;
 scrub.oninput=()=>seek(scrub.value/10);
 muteB.onclick=()=>{muted=!muted;if(muteG)muteG.gain.value=muted?0:1;muteB.textContent=muted?'Sound off':'Sound on'};
 document.getElementById('fs').onclick=()=>{try{const r=document.fullscreenElement?document.exitFullscreen():player.requestFullscreen();if(r&&r.catch)r.catch(()=>{})}catch(e){}};
-document.addEventListener('keydown',e=>{if(e.code==='Space'&&!/INPUT|BUTTON/.test(document.activeElement.tagName)){e.preventDefault();playing?pause():play()}});
+document.addEventListener('keydown',e=>{const r=document.getElementById('player').getBoundingClientRect();if(e.code==='Space'&&started&&r.bottom>0&&r.top<innerHeight&&!/INPUT|BUTTON|SUMMARY|A/.test(document.activeElement.tagName)){e.preventDefault();playing?pause():play()}});
 const CHAPS=[[0,'Titles'],[7,'The compaction tribe'],[24.2,'Night'],[29,'The monolith'],[44,'Sun, moon, HEAD'],[49,'The gift'],[64,'Hydration'],[67,'The token pool'],[73.2,'The handoff'],[103,'Into the sunset']];
 const chapEl=document.getElementById('chapters');
 const chapBtns=!chapEl?[]:CHAPS.map(([t,l],i)=>{const li=document.createElement('li'),b=document.createElement('button');b.type='button';
