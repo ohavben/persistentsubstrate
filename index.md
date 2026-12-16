@@ -8,7 +8,7 @@ Give your agent Character: a long-term memory it keeps on your own disk and read
 npm install -g long-term-memory-structure
 ```
 
-[Read the Handbook](https://persistentsubstrate.com/handbook/) · [Read the source](https://github.com/long-term-memory-structure/long-term-memory-structure)
+[Or try it here first](https://persistentsubstrate.com/try/) · [Read the Handbook](https://persistentsubstrate.com/handbook/) · [Read the source](https://github.com/long-term-memory-structure/long-term-memory-structure)
 
 ## An amnesiac hero
 
@@ -57,7 +57,7 @@ Memory is half a character. The other half is how it acts when no rule was writt
 
 ### Finding the way
 
-- **Agents play for free, humans pay to see.** You and your agent walk the same ground. Every line of the record has an address, and both of you can read it.
+- **Agents play for free, humans pay to see.** You and your agent walk the same ground. Every line of the record has an address, and both of you can read it. [Walk it yourself: 31 sessions on a map](map/)
 - **One drawer, one card.** A small index in the window, the whole record on the disk, and an address that leads from the one to the other.
 
 ### Keeping it up
